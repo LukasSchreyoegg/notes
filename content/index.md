@@ -1,6 +1,8 @@
 ---
 title: Physik Notes
 ---
+# Physik Notes
+
 Notizen zu den ersten beiden Semestern Physik an der TUM, geschrieben für Erst- und Zweitsemester. Ein Begriff pro Notiz, Intuition und Bild zuerst, dann die saubere Mathematik.
 
 *Notes on the first two semesters of physics at TUM, written in German.*
