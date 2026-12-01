@@ -3,5 +3,5 @@
 # Danach in GitHub Desktop committen und pushen – die Seite baut sich automatisch neu.
 QUELLE="$HOME/Desktop/Physik/Physik Notes Student/"
 ZIEL="$(cd "$(dirname "$0")" && pwd)/content/"
-rsync -a --delete --exclude ".obsidian" --exclude ".DS_Store" --exclude "index.md" "$QUELLE" "$ZIEL"
+rsync -a --delete --exclude ".obsidian" --exclude ".DS_Store" "$QUELLE" "$ZIEL"
 echo "Fertig: Notes nach content/ kopiert. Jetzt in GitHub Desktop committen und pushen."
