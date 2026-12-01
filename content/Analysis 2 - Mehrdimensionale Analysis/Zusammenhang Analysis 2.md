@@ -75,3 +75,4 @@ Dies ist die mathematische Grundlage des [[Lagrange-Formalismus|Lagrange-Formali
 ## Fachüberblick
 
 [[Analysis 2 - Überblick]] enthält die Kapitelstruktur und die Leitfragen der einzelnen Notizen.
+

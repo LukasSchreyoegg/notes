@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 320" width="940" height="320" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9a9a9a" />
+    </marker>
+  </defs>
+  <style>.bg{fill:#0b0b0c}.ax{stroke:#3a3a3e;stroke-width:1.2}.waveE{stroke:#fff;stroke-width:2.2;fill:none}.waveB{stroke:#9a9a9a;stroke-width:1.8;fill:none}.var{font-family:"Times New Roman",Times,serif;font-style:italic;font-size:16px;fill:#fff}.lab{font-size:12.5px;fill:#9a9a9a}.labw{font-size:12.5px;fill:#fff}.t1{font-size:15px;fill:#d6d6d6;text-anchor:middle}.t2{font-size:12.5px;fill:#9a9a9a;text-anchor:middle}</style>
+  <rect class="bg" x="10" y="10" width="920" height="300" rx="14" />
+  <line class="ax" x1="88" y1="250" x2="165" y2="250" marker-end="url(#arrow)" />
+  <line class="ax" x1="88" y1="250" x2="88" y2="175" marker-end="url(#arrow)" />
+  <line class="ax" x1="88" y1="250" x2="130" y2="211" marker-end="url(#arrow)" />
+  <text class="var" x="168" y="255">x</text>
+  <text class="var" x="78" y="170">E</text>
+  <text class="var" x="133" y="211">B</text>
+  <text class="lab" x="42" y="283">E ⟂ B ⟂ propagation</text>
+  <line class="ax" x1="220" y1="170" x2="875" y2="170" marker-end="url(#arrow)" />
+  <text class="var" x="875" y="175">x</text>
+  <path class="waveE" d="M230.0,130.0 L239.8,121.2 L249.7,112.8 L259.5,105.0 L269.4,98.2 L279.2,92.6 L289.1,88.4 L298.9,85.9 L308.8,85.0 L318.6,85.9 L328.4,88.4 L338.3,92.6 L348.1,98.2 L358.0,105.0 L367.8,112.8 L377.7,121.2 L387.5,130.0 L397.3,138.8 L407.2,147.2 L417.0,155.0 L426.9,161.8 L436.7,167.4 L446.6,171.6 L456.4,174.1 L466.3,175.0 L476.1,174.1 L485.9,171.6 L495.8,167.4 L505.6,161.8 L515.5,155.0 L525.3,147.2 L535.2,138.8 L545.0,130.0 L554.8,121.2 L564.7,112.8 L574.5,105.0 L584.4,98.2 L594.2,92.6 L604.1,88.4 L613.9,85.9 L623.8,85.0 L633.6,85.9 L643.4,88.4 L653.3,92.6 L663.1,98.2 L673.0,105.0 L682.8,112.8 L692.7,121.2 L702.5,130.0 L712.3,138.8 L722.2,147.2 L732.0,155.0 L741.9,161.8 L751.7,167.4 L761.6,171.6 L771.4,174.1 L781.3,175.0 L791.1,174.1 L800.9,171.6 L810.8,167.4 L820.6,161.8 L830.5,155.0 L840.3,147.2 L850.2,138.8 L860.0,130.0" />
+  <path class="waveB" d="M230.0,220.0 L239.8,213.4 L249.7,207.0 L259.5,201.1 L269.4,196.0 L279.2,191.7 L289.1,188.6 L298.9,186.7 L308.8,186.0 L318.6,186.7 L328.4,188.6 L338.3,191.7 L348.1,196.0 L358.0,201.1 L367.8,207.0 L377.7,213.4 L387.5,220.0 L397.3,226.6 L407.2,233.0 L417.0,238.9 L426.9,244.0 L436.7,248.3 L446.6,251.4 L456.4,253.3 L466.3,254.0 L476.1,253.3 L485.9,251.4 L495.8,248.3 L505.6,244.0 L515.5,238.9 L525.3,233.0 L535.2,226.6 L545.0,220.0 L554.8,213.4 L564.7,207.0 L574.5,201.1 L584.4,196.0 L594.2,191.7 L604.1,188.6 L613.9,186.7 L623.8,186.0 L633.6,186.7 L643.4,188.6 L653.3,191.7 L663.1,196.0 L673.0,201.1 L682.8,207.0 L692.7,213.4 L702.5,220.0 L712.3,226.6 L722.2,233.0 L732.0,238.9 L741.9,244.0 L751.7,248.3 L761.6,251.4 L771.4,253.3 L781.3,254.0 L791.1,253.3 L800.9,251.4 L810.8,248.3 L820.6,244.0 L830.5,238.9 L840.3,233.0 L850.2,226.6 L860.0,220.0" />
+  <text class="labw" x="265" y="70">E_y(x,t)</text>
+  <text class="lab" x="265" y="275">B_z(x,t) — same phase</text>
+  <text class="t1" x="565" y="286">Plane wave: both fields oscillate transversely to propagation</text>
+  <text class="t2" x="565" y="303">in vacuum: E₀ = c B₀ and E × B points along the direction of propagation</text>
+</svg>

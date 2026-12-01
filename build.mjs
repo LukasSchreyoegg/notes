@@ -21,23 +21,23 @@ const SUBJECTS = {
 
 const COURSES = [
   { key: 'lineare-algebra', folder: 'Lineare Algebra', subj: 'la', dot: '#86B892', tint: '#E3F0E5',
-    de: 'Lineare Algebra', en: 'Linear algebra', ledeDe: 'Semester 1.', ledeEn: 'Semester 1. Notes in German.',
+    de: 'Lineare Algebra', en: 'Linear algebra', ledeDe: 'Semester 1.', ledeEn: 'Semester 1.',
     back: `${BASE}/`, backDe: 'Notizen', backEn: 'Notes',
     viz: { href: '/linear-algebra-visualizations/', lock: 'linearAlgebra', de: 'Zu Linearer Algebra gibt es interaktive Visualisierungen.', en: 'Linear algebra comes with interactive visualizations.', toDe: 'Zu den Visualisierungen', toEn: 'To the visualizations' } },
   { key: 'analysis-1', folder: 'Analysis 1 - Eindimensionale Analysis', subj: 'ana', dot: '#2F6B3E', tint: '#D8E8DB',
-    de: 'Analysis 1', en: 'Analysis 1', ledeDe: 'Semester 1 · Eine Variable.', ledeEn: 'Semester 1 · One variable. Notes in German.',
+    de: 'Analysis 1', en: 'Analysis 1', ledeDe: 'Semester 1 · Eine Variable.', ledeEn: 'Semester 1 · One variable.',
     back: `${BASE}/analysis/`, backDe: 'Analysis', backEn: 'Analysis' },
   { key: 'analysis-2', folder: 'Analysis 2 - Mehrdimensionale Analysis', subj: 'ana', dot: '#2F6B3E', tint: '#E3F0E5',
-    de: 'Analysis 2', en: 'Analysis 2', ledeDe: 'Semester 2 · Mehrere Variablen.', ledeEn: 'Semester 2 · Several variables. Notes in German.',
+    de: 'Analysis 2', en: 'Analysis 2', ledeDe: 'Semester 2 · Mehrere Variablen.', ledeEn: 'Semester 2 · Several variables.',
     back: `${BASE}/analysis/`, backDe: 'Analysis', backEn: 'Analysis' },
   { key: 'experimentalphysik-1', folder: 'Experimentalphysik 1 - Mechanik', subj: 'ex', dot: '#C27A3A', tint: '#F6E3D0',
-    de: 'Experimentalphysik 1', en: 'Experimental Physics 1', ledeDe: 'Semester 1 · Mechanik.', ledeEn: 'Semester 1 · Mechanics. Notes in German.',
+    de: 'Experimentalphysik 1', en: 'Experimental Physics 1', ledeDe: 'Semester 1 · Mechanik.', ledeEn: 'Semester 1 · Mechanics.',
     back: `${BASE}/experimentalphysik/`, backDe: 'Experimentalphysik', backEn: 'Experimental physics' },
   { key: 'experimentalphysik-2', folder: 'Experimentalphysik 2 - Elektrodynamik', subj: 'ex', dot: '#C27A3A', tint: '#F8ECD9',
-    de: 'Experimentalphysik 2', en: 'Experimental Physics 2', ledeDe: 'Semester 2 · Elektrizität und Magnetismus.', ledeEn: 'Semester 2 · Electricity and magnetism. Notes in German.',
+    de: 'Experimentalphysik 2', en: 'Experimental Physics 2', ledeDe: 'Semester 2 · Elektrizität und Magnetismus.', ledeEn: 'Semester 2 · Electricity and magnetism.',
     back: `${BASE}/experimentalphysik/`, backDe: 'Experimentalphysik', backEn: 'Experimental physics' },
   { key: 'theoretische-physik-1', folder: 'Theoretische Physik 1 - Mechanik', subj: 'th', dot: '#4A6FA5', tint: '#DFE7F3',
-    de: 'Theoretische Physik 1', en: 'Theoretical Physics 1', ledeDe: 'Semester 2 · Mechanik.', ledeEn: 'Semester 2 · Mechanics. Notes in German.',
+    de: 'Theoretische Physik 1', en: 'Theoretical Physics 1', ledeDe: 'Semester 2 · Mechanik.', ledeEn: 'Semester 2 · Mechanics.',
     back: `${BASE}/theoretische-physik/`, backDe: 'Theoretische Physik', backEn: 'Theoretical physics' },
   { key: 'theoretische-physik-2', folder: null, subj: 'th', dot: '#4A6FA5', tint: '#E8EEF8',
     de: 'Theoretische Physik 2', en: 'Theoretical Physics 2', ledeDe: 'Semester 3 · Läuft dieses Semester.', ledeEn: 'Semester 3 · Running this semester.',
@@ -84,7 +84,7 @@ function plain(t) {
   return t.replace(/\$([^$]+)\$/g, (_, m) => m
     .replace(/\\mathbb\s*\{?R\}?/g, 'ℝ').replace(/\\mathbb\s*\{?C\}?/g, 'ℂ').replace(/\\mathbb\s*\{?N\}?/g, 'ℕ')
     .replace(/\^n/g, 'ⁿ').replace(/\^2/g, '²').replace(/\^3/g, '³')
-    .replace(/\\neq\s*/g, ' ≠ ').replace(/\\le(q)?\s*/g, ' ≤ ').replace(/\\ge(q)?\s*/g, ' ≥ ').replace(/\\to\s*/g, ' → ').replace(/\\in\s*/g, ' ∈ ')
+    .replace(/\\neq?(?![a-zA-Z])\s*/g, ' ≠ ').replace(/\\le(q)?\s*/g, ' ≤ ').replace(/\\ge(q)?\s*/g, ' ≥ ').replace(/\\to\s*/g, ' → ').replace(/\\in\s*/g, ' ∈ ')
     .replace(/\\(det|dim|ker|rank|sin|cos|exp|ln)\b\s*/g, '$1 ').replace(/\\[a-zA-Z]+\s*/g, '').replace(/[{}]/g, '').replace(/\s+/g, ' ').trim());
 }
 function rich(t) {
@@ -156,6 +156,48 @@ for (const course of COURSES) {
   course.extra.sort((a, b) => (a.kind === b.kind ? collator.compare(a.main, b.main) : a.kind === 'overview' ? -1 : 1));
 }
 
+// ---------------------------------------------------------------- Englische Fassungen (content/English, gleiche Struktur und Dateinamen)
+const EN_ROOT = path.join(SRC, 'English');
+const enFiles = new Map();
+(function walk(dir) {
+  if (!fs.existsSync(dir)) return;
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) walk(p);
+    else if (e.name.endsWith('.md')) enFiles.set(nfc(path.relative(EN_ROOT, p)), p);
+  }
+})(EN_ROOT);
+// Kapitelnamen, die im englischen Frontmatter noch deutsch sind
+const CHAPTER_EN = {
+  'Differentialrechnung': 'Differential calculus', 'Kurvenintegrale und Vektoranalysis': 'Line integrals and vector analysis',
+  'Umkehrsatz und Untermannigfaltigkeiten': 'Inverse function theorem and submanifolds', 'DGL und Variationsrechnung': 'ODEs and calculus of variations',
+  'Grundlagen': 'Fundamentals', 'Kinematik': 'Kinematics', 'Dynamik': 'Dynamics', 'Arbeit und Energie': 'Work and energy',
+  'Impuls und Stöße': 'Momentum and collisions', 'Starrer Körper': 'Rigid bodies', 'Schwingungen': 'Oscillations', 'Wellen': 'Waves',
+  'Hydromechanik': 'Fluid mechanics', 'Thermodynamik': 'Thermodynamics', 'Elektrostatik': 'Electrostatics', 'Elektrischer Strom': 'Electric current',
+  'Magnetostatik': 'Magnetostatics', 'Spezielle Relativitätstheorie': 'Special relativity', 'Zeitabhängige Felder': 'Time-dependent fields',
+  'Wechselstrom': 'Alternating current', 'Elektromagnetische Schwingungen': 'Electromagnetic oscillations', 'Elektromagnetische Wellen': 'Electromagnetic waves',
+  'Grundbegriffe': 'Basic concepts', 'Newtonsche Dynamik': 'Newtonian dynamics', 'Lagrange-Mechanik': 'Lagrangian mechanics',
+  'Zweikörperproblem': 'Two-body problem', 'Kleine Schwingungen': 'Small oscillations', 'Hamilton-Mechanik': 'Hamiltonian mechanics',
+  'Mechanik der Kontinua': 'Continuum mechanics'
+};
+const missingEn = [];
+for (const n of notes) {
+  const f = enFiles.get(nfc(path.relative(SRC, n.file)));
+  if (!f) { missingEn.push(n.name); continue; }
+  const { fm, title, body } = parseNote(f);
+  const t = splitTitle(title);
+  n.hasEn = true; n.enRaw = t.main; n.enMain = plain(t.main); n.enBody = body;
+  n.enKapitel = typeof fm.kapitel === 'string' ? fm.kapitel : '';
+}
+for (const n of notes) if (!n.hasEn) { n.enMain = n.main; n.enRaw = n.mainRaw; }
+// englische Kapitelnamen aus dem Frontmatter (kapitel: "04 - Determinants")
+for (const c of COURSES) for (const ch of c.chapters) {
+  const cnt = new Map();
+  for (const n of ch.notes) { const m = (n.enKapitel || '').match(/^\s*\d+\s*-\s*(.+)$/); if (m) cnt.set(m[1].trim(), (cnt.get(m[1].trim()) || 0) + 1); }
+  ch.en = [...cnt.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] || ch.name;
+  if (ch.en === ch.name && CHAPTER_EN[ch.name]) ch.en = CHAPTER_EN[ch.name];
+}
+
 // ---------------------------------------------------------------- Markdown → HTML
 const md = new MarkdownIt({ html: true, breaks: true, linkify: false, typographer: false });
 md.use(texmath, { engine: katex, delimiters: 'dollars', katexOptions: { throwOnError: false, output: 'html', strict: 'ignore' } });
@@ -163,11 +205,12 @@ md.use(texmath, { engine: katex, delimiters: 'dollars', katexOptions: { throwOnE
 const unresolved = [];
 
 function resolve(target) {
-  return byName.get(nfc(target).trim().toLowerCase());
+  const t = nfc(target).trim();
+  return byName.get(t.toLowerCase()) || byName.get(t.split('/').pop().toLowerCase());
 }
 
-function preprocess(note) {
-  let s = note.body;
+function preprocess(note, body, track) {
+  let s = body;
   // In Tabellenzeilen | innerhalb von $…$ schützen (sonst zerlegt der Tabellen-Parser die Formel)
   s = s.split('\n').map((line) => {
     if (!/^\s*\|/.test(line)) return line;
@@ -179,20 +222,20 @@ function preprocess(note) {
   s = s.replace(/\[\[([^\]|#]+)(#[^\]|]*)?(?:\|([^\]]+))?\]\]/g, (_, target, hash, label) => {
     const text = (label || target).trim();
     const t = resolve(target);
-    if (!t) { unresolved.push(`${note.name} → ${target}`); return text; }
-    if (t !== note) { note.links.add(t); t.backlinks.add(note); }
+    if (!t) { unresolved.push(`${track ? '' : '[EN] '}${note.name} → ${target}`); return text; }
+    if (track && t !== note) { note.links.add(t); t.backlinks.add(note); }
     const h = hash && hash.length > 1 ? '#' + slug(hash.slice(1)) : '';
     return `<a class="wl" href="${t.url}${h}">${text}</a>`;
   });
   return s;
 }
 
-function render(note) {
-  let html = md.render(preprocess(note));
+function render(note, body, track, idPrefix) {
+  let html = md.render(preprocess(note, body, track));
   const toc = [];
   html = html.replace(/<h([23])>([\s\S]*?)<\/h\1>/g, (_, lvl, inner) => {
     const text = inner.replace(/<[^>]+>/g, '').trim();
-    const id = slug(text) || 'abschnitt';
+    const id = idPrefix + (slug(text) || 'abschnitt');
     if (lvl === '2') toc.push({ id, text });
     return `<h${lvl} id="${id}">${inner}</h${lvl}>`;
   });
@@ -202,7 +245,10 @@ function render(note) {
   return { html, toc };
 }
 
-for (const n of notes) Object.assign(n, render(n));
+for (const n of notes) {
+  Object.assign(n, render(n, n.body, true, ''));
+  if (n.hasEn) { const r = render(n, n.enBody, false, 'en-'); n.enHtml = r.html; n.enToc = r.toc; }
+}
 
 // ---------------------------------------------------------------- gemeinsame Bausteine
 const FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">';
@@ -357,7 +403,7 @@ function buildGraph() {
       N[i].x = x; N[i].y = y;
     }
   }
-  const nodes = N.map((x, i) => ({ id: i, s: x.s, label: x.n.main, x: +x.x.toFixed(1), y: +x.y.toFixed(1),
+  const nodes = N.map((x, i) => ({ id: i, s: x.s, label: x.n.main, labelEn: x.n.enMain, x: +x.x.toFixed(1), y: +x.y.toFixed(1),
     r: x.n.kind === 'overview' ? 8 : +(2.6 + Math.sqrt(x.deg) * 0.75).toFixed(1), href: x.n.url,
     course: x.n.kind === 'overview' ? { de: SHORT[x.n.course.key] ? SHORT[x.n.course.key][0] : x.n.course.de, en: SHORT[x.n.course.key] ? SHORT[x.n.course.key][1] : x.n.course.en, ly: +(x.e[1] - x.e[3] - 10).toFixed(1), lx: x.e[0] } : null }));
   return { nodes, edges: E };
@@ -441,7 +487,7 @@ ${FOOTER}`;
 const G = ${json(graph)};
 const TT = ${json({
     en: { ...COMMON_T.en, kicker: 'Notes', title: 'The picture first, then the formula.',
-      lede: 'My notes from the first and second semester at TUM, for first- and second-year students: intuition, a clean derivation, a typical exercise and the mistakes people actually make. Written in German.',
+      lede: 'My notes from the first and second semester at TUM, for first- and second-year students: intuition, a clean derivation, a typical exercise and the mistakes people actually make.',
       filterLabel: 'Filter by subject', overview: 'Overview', overviewHint: 'Each dot is a note, each line a link. Hover over a dot.',
       graphLabel: 'Graph of all notes and their links, coloured by subject', subjLabel: 'Notes by subject', open: 'Open', notes: 'notes', all: 'All subjects' },
     de: { ...COMMON_T.de, kicker: 'Notizen', title: 'Erst das Bild, dann die Formel.',
@@ -459,11 +505,11 @@ class Component extends DCLogic {
     const inS = (i) => subj === 'all' || G.nodes[i].s === subj;
     const nodes = G.nodes.map((n) => {
       const on = inS(n.id) && (hov === null || nb.has(n.id));
-      return { href: n.href, label: n.label, x: n.x, y: n.y, r: hov === n.id ? n.r + 2 : n.r, color: S[n.s].color, op: on ? 1 : 0.15,
+      return { href: n.href, label: de ? n.label : n.labelEn, x: n.x, y: n.y, r: hov === n.id ? n.r + 2 : n.r, color: S[n.s].color, op: on ? 1 : 0.15,
         enter: () => this.setState({ hov: n.id }), leave: () => this.setState({ hov: null }) };
     });
     const labels = [];
-    if (hov !== null) { const n = G.nodes[hov]; labels.push({ label: n.label, x: n.x, y: (n.y - n.r - 9).toFixed(1), fw: 600, op: 1 }); }
+    if (hov !== null) { const n = G.nodes[hov]; labels.push({ label: de ? n.label : n.labelEn, x: n.x, y: (n.y - n.r - 9).toFixed(1), fw: 600, op: 1 }); }
     else G.nodes.forEach((n) => { if (n.course && inS(n.id)) labels.push({ label: n.course[de ? 'de' : 'en'], x: n.course.lx, y: n.course.ly, fw: 600, op: 1 }); });
     const edges = G.edges.map(([a, b]) => {
       const pa = G.nodes[a], pb = G.nodes[b];
@@ -493,7 +539,7 @@ class Component extends DCLogic {
 // ---------------------------------------------------------------- Fachseiten (2. Ebene)
 const SUBJECT_PAGES = [
   { key: 'analysis', title: 'Analysis', dotKicker: '#2F6B3E',
-    T: { en: { back: 'Notes', kicker: 'Notes', title: 'Analysis', lede: 'Two lectures, two semesters: functions of one variable in Analysis 1, several variables in Analysis 2. Notes in German.', navLabel: 'Lectures', allNotes: 'All notes', a: 'Analysis 1', aSem: 'Semester 1', aSub: 'One variable', b: 'Analysis 2', bSem: 'Semester 2', bSub: 'Several variables', vizLink: 'Analysis comes with interactive visualizations.', toViz: 'To the visualizations' },
+    T: { en: { back: 'Notes', kicker: 'Notes', title: 'Analysis', lede: 'Two lectures, two semesters: functions of one variable in Analysis 1, several variables in Analysis 2.', navLabel: 'Lectures', allNotes: 'All notes', a: 'Analysis 1', aSem: 'Semester 1', aSub: 'One variable', b: 'Analysis 2', bSem: 'Semester 2', bSub: 'Several variables', vizLink: 'Analysis comes with interactive visualizations.', toViz: 'To the visualizations' },
          de: { back: 'Notizen', kicker: 'Notizen', title: 'Analysis', lede: 'Zwei Vorlesungen, zwei Semester: Funktionen einer Variablen in Analysis 1, mehrerer Variablen in Analysis 2.', navLabel: 'Vorlesungen', allNotes: 'Alle Notizen', a: 'Analysis 1', aSem: 'Semester 1', aSub: 'Eine Variable', b: 'Analysis 2', bSem: 'Semester 2', bSub: 'Mehrere Variablen', vizLink: 'Zu Analysis gibt es interaktive Visualisierungen.', toViz: 'Zu den Visualisierungen' } },
     tileA: { href: `${BASE}/analysis-1/`, bg: '#2F6B3E', fg: '#FFFFFF', sub: '#E3F0E5', svg: `<svg width="108" height="108" viewBox="0 0 130 130" aria-hidden="true" style="flex: 0 0 auto; align-self: center">
 <path class="ani a-grow" d="M22 104 L22 70 C45 30 70 30 90 52 C100 63 106 60 110 56 L110 104 Z" fill="#FFFFFF" fill-opacity="0.3"></path>
@@ -508,7 +554,7 @@ const SUBJECT_PAGES = [
 </svg>` },
     link: { href: '/analysis-visualizations/', text: 'vizLink', to: 'toViz' } },
   { key: 'experimentalphysik', title: 'Experimental physics', dotKicker: '#C27A3A',
-    T: { en: { back: 'Notes', kicker: 'Notes', title: 'Experimental physics', lede: 'Two lectures, two semesters: mechanics in Experimental Physics 1, electromagnetism in Experimental Physics 2. Notes in German.', navLabel: 'Lectures', allNotes: 'All notes', a: 'Experimental Physics 1', aSem: 'Semester 1', aSub: 'Mechanics', b: 'Experimental Physics 2', bSem: 'Semester 2', bSub: 'Electricity and magnetism', vizLink: 'Both lectures come with interactive visualizations.', toViz: 'Go to projects' },
+    T: { en: { back: 'Notes', kicker: 'Notes', title: 'Experimental physics', lede: 'Two lectures, two semesters: mechanics in Experimental Physics 1, electromagnetism in Experimental Physics 2.', navLabel: 'Lectures', allNotes: 'All notes', a: 'Experimental Physics 1', aSem: 'Semester 1', aSub: 'Mechanics', b: 'Experimental Physics 2', bSem: 'Semester 2', bSub: 'Electricity and magnetism', vizLink: 'Both lectures come with interactive visualizations.', toViz: 'Go to projects' },
          de: { back: 'Notizen', kicker: 'Notizen', title: 'Experimentalphysik', lede: 'Zwei Vorlesungen, zwei Semester: Mechanik in Experimentalphysik 1, Elektromagnetismus in Experimentalphysik 2.', navLabel: 'Vorlesungen', allNotes: 'Alle Notizen', a: 'Experimentalphysik 1', aSem: 'Semester 1', aSub: 'Mechanik', b: 'Experimentalphysik 2', bSem: 'Semester 2', bSub: 'Elektrizität und Magnetismus', vizLink: 'Zu beiden Vorlesungen gibt es interaktive Visualisierungen.', toViz: 'Zu den Projekten' } },
     tileA: { href: `${BASE}/experimentalphysik-1/`, bg: '#C27A3A', fg: '#2A1606', sub: '#3A1D0B', svg: `<svg width="108" height="108" viewBox="0 0 130 130" aria-hidden="true" style="flex: 0 0 auto; align-self: center">
 <path d="M22 108 A92 92 0 0 0 108 108" fill="none" stroke="#2A1606" stroke-opacity="0.35" stroke-width="2.5" stroke-dasharray="0 8" stroke-linecap="round"></path>
@@ -523,7 +569,7 @@ const SUBJECT_PAGES = [
 </svg>` },
     link: { href: '/projects.html', text: 'vizLink', to: 'toViz' } },
   { key: 'theoretische-physik', title: 'Theoretical physics', dotKicker: '#4A6FA5',
-    T: { en: { back: 'Notes', kicker: 'Notes', title: 'Theoretical physics', lede: 'Mechanics in Theoretical Physics 1. Theoretical Physics 2 is running this semester, and its notes grow along with it. Notes in German.', navLabel: 'Lectures', allNotes: 'All notes', a: 'Theoretical Physics 1', aSem: 'Semester 2', aSub: 'Mechanics', b: 'Theoretical Physics 2', bSem: 'Semester 3', bSub: 'In progress', vizLink: 'Theoretical Physics 1 comes with the mechanics visualizations.', toViz: 'Go to projects' },
+    T: { en: { back: 'Notes', kicker: 'Notes', title: 'Theoretical physics', lede: 'Mechanics in Theoretical Physics 1. Theoretical Physics 2 is running this semester, and its notes grow along with it.', navLabel: 'Lectures', allNotes: 'All notes', a: 'Theoretical Physics 1', aSem: 'Semester 2', aSub: 'Mechanics', b: 'Theoretical Physics 2', bSem: 'Semester 3', bSub: 'In progress', vizLink: 'Theoretical Physics 1 comes with the mechanics visualizations.', toViz: 'Go to projects' },
          de: { back: 'Notizen', kicker: 'Notizen', title: 'Theoretische Physik', lede: 'Mechanik in Theoretischer Physik 1. Theoretische Physik 2 läuft dieses Semester, die Notizen wachsen mit.', navLabel: 'Vorlesungen', allNotes: 'Alle Notizen', a: 'Theoretische Physik 1', aSem: 'Semester 2', aSub: 'Mechanik', b: 'Theoretische Physik 2', bSem: 'Semester 3', bSub: 'Läuft gerade', vizLink: 'Zu Theoretischer Physik 1 passen die Mechanik-Visualisierungen.', toViz: 'Zu den Projekten' } },
     tileA: { href: `${BASE}/theoretische-physik-1/`, bg: '#4A6FA5', fg: '#FFFFFF', sub: '#FFFFFF', svg: `<svg width="108" height="108" viewBox="0 0 130 130" aria-hidden="true" style="flex: 0 0 auto; align-self: center">
 <circle cx="65" cy="65" r="44" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2.5" stroke-dasharray="0 8" stroke-linecap="round"></circle>
@@ -587,9 +633,9 @@ class Component extends DCLogic {
 function buildCourses() {
   for (const c of COURSES) {
     const data = {
-      extra: c.extra.map((n) => ({ title: n.main, url: n.url, kind: n.kind, q: (n.main + ' ' + n.aliases.join(' ')).toLowerCase() })),
-      chapters: c.chapters.map((ch) => ({ id: ch.id, num: ch.num, name: ch.name,
-        notes: ch.notes.map((n) => ({ title: n.main, en: n.en, url: n.url, q: (n.main + ' ' + n.en + ' ' + n.aliases.join(' ') + ' ' + ch.name).toLowerCase() })) }))
+      extra: c.extra.map((n) => ({ title: n.main, titleEn: n.enMain, url: n.url, kind: n.kind, q: (n.main + ' ' + n.enMain + ' ' + n.aliases.join(' ')).toLowerCase() })),
+      chapters: c.chapters.map((ch) => ({ id: ch.id, num: ch.num, name: ch.name, nameEn: ch.en,
+        notes: ch.notes.map((n) => ({ title: n.main, titleEn: n.enMain, url: n.url, q: (n.main + ' ' + n.enMain + ' ' + n.en + ' ' + n.aliases.join(' ') + ' ' + ch.name + ' ' + ch.en).toLowerCase() })) }))
     };
     const viz = c.viz ? `<a class="lnk fade" href="${c.viz.href}" data-lock="${c.viz.lock}" data-lock-hide style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 20px; margin-bottom: 16px; padding: 16px 24px; border-radius: 24px; background: rgba(255,255,255,.75); animation-delay: .39s">
 <span style="font-size: 16px">{{t.vizLink}}</span>
@@ -682,11 +728,11 @@ class Component extends DCLogic {
     const hit = (s) => words.every((w) => s.indexOf(w) >= 0);
     const total = D.chapters.reduce((a, ch) => a + ch.notes.length, 0);
     const chapters = D.chapters.map((ch) => {
-      const rows = ch.notes.map((n, i) => ({ title: n.title, url: n.url, num: String(i + 1).padStart(2, '0'), ok: hit(n.q) })).filter((r) => r.ok);
-      return { id: ch.id, num: ch.num, name: ch.name, rows, count: rows.length + ' ' + (rows.length === 1 ? t.note : t.notes) };
+      const rows = ch.notes.map((n, i) => ({ title: de ? n.title : n.titleEn, url: n.url, num: String(i + 1).padStart(2, '0'), ok: hit(n.q) })).filter((r) => r.ok);
+      return { id: ch.id, num: ch.num, name: de ? ch.name : ch.nameEn, rows, count: rows.length + ' ' + (rows.length === 1 ? t.note : t.notes) };
     }).filter((ch) => ch.rows.length > 0);
     const overview = D.extra.filter((x) => x.kind === 'overview');
-    const conn = D.extra.filter((x) => x.kind === 'connection' && (!words.length || hit(x.q))).map((x) => ({ title: x.title, url: x.url }));
+    const conn = D.extra.filter((x) => x.kind === 'connection' && (!words.length || hit(x.q))).map((x) => ({ title: de ? x.title : x.titleEn, url: x.url }));
     return {
       t, q, chapters, overview, conn, hasConn: conn.length > 0,
       hasTopics: total > 0, isEmpty: total === 0, noMatch: total > 0 && chapters.length === 0 && conn.length === 0,
@@ -699,7 +745,9 @@ class Component extends DCLogic {
 }
 
 // ---------------------------------------------------------------- Notizseiten
-const NOTE_CSS = `.wrap{max-width:1120px;min-height:100vh;box-sizing:border-box;margin:0 auto;padding:0 28px;display:flex;flex-direction:column}
+const LANG_EARLY = `<script>(function(){var l='en';try{var q=(location.search.match(/[?&]lang=(en|de)\\b/)||[])[1];var s=localStorage.getItem('lang');l=q||(s==='de'||s==='en'?s:'en')}catch(e){}document.documentElement.lang=l})();</script>`;
+const NOTE_CSS = `html[lang="de"] .lang-en{display:none!important}html:not([lang="de"]) .lang-de{display:none!important}
+.wrap{max-width:1120px;min-height:100vh;box-sizing:border-box;margin:0 auto;padding:0 28px;display:flex;flex-direction:column}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:20px;align-items:start;margin-bottom:16px}
 @media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.aside{position:static!important}}
 .prose{background:#FFFFFF;border-radius:32px;padding:30px 40px 34px;font-size:17px;line-height:1.7;color:#1D1D1B;min-width:0}
@@ -767,26 +815,30 @@ function buildNotes() {
       const i = seq.indexOf(n);
       const prev = seq[i - 1], next = seq[i + 1];
       const kickerDe = `Notizen · ${c.de}${ch ? ' · ' + ch.num + ' ' + ch.name : ''}`;
-      const kickerEn = `Notes · ${c.en}${ch ? ' · ' + ch.num + ' ' + ch.name : ''}`;
+      const kickerEn = `Notes · ${c.en}${ch ? ' · ' + ch.num + ' ' + ch.en : ''}`;
+      const T = (x) => L(x.main, x.enMain);
       const sib = ch ? ch.notes : c.extra;
       const back = [...n.backlinks].sort((a, b) => collator.compare(a.main, b.main));
       const aside = `<aside class="aside" style="position: sticky; top: 16px">
-${n.toc.length > 1 ? `<div class="side"><h3>${L('Auf dieser Seite', 'On this page')}</h3>
+${n.toc.length > 1 ? `<div class="side lang-de"><h3>Auf dieser Seite</h3>
 ${n.toc.map((x) => `<a href="#${x.id}">${esc(x.text)}</a>`).join('\n')}
 </div>` : ''}
-<div class="side"><h3>${ch ? esc(ch.num + ' · ' + ch.name) : L('Überblick', 'Overview')}</h3>
-${sib.map((s) => `<a href="${s.url}"${s === n ? ' class="cur" aria-current="page"' : ''}>${esc(s.main)}</a>`).join('\n')}
+${n.hasEn && n.enToc.length > 1 ? `<div class="side lang-en"><h3>On this page</h3>
+${n.enToc.map((x) => `<a href="#${x.id}">${esc(x.text)}</a>`).join('\n')}
+</div>` : ''}
+<div class="side"><h3>${ch ? L(ch.num + ' · ' + ch.name, ch.num + ' · ' + ch.en) : L('Überblick', 'Overview')}</h3>
+${sib.map((s) => `<a href="${s.url}"${s === n ? ' class="cur" aria-current="page"' : ''}>${T(s)}</a>`).join('\n')}
 <a href="${BASE}/${c.key}/" style="margin-top: 6px; color: #2F6B3E; font-weight: 500">${L('Alle Notizen', 'All notes')} <span class="arrow" aria-hidden="true">→</span></a>
 </div>
 ${back.length ? `<div class="side"><h3>${L('Verlinkt von', 'Linked from')}</h3>
-${back.slice(0, 12).map((s) => `<a href="${s.url}">${esc(s.main)}</a>`).join('\n')}
+${back.slice(0, 12).map((s) => `<a href="${s.url}">${T(s)}</a>`).join('\n')}
 </div>` : ''}
 </aside>`;
       const pn = `<nav class="pnav" aria-label="${esc('Weitere Notizen')}">
-${prev ? `<a class="pn" href="${prev.url}"><small>← ${L('Vorherige Notiz', 'Previous note')}</small><span>${esc(prev.main)}</span></a>` : '<span></span>'}
-${next ? `<a class="pn next" href="${next.url}"><small>${L('Nächste Notiz', 'Next note')} →</small><span>${esc(next.main)}</span></a>` : '<span></span>'}
+${prev ? `<a class="pn" href="${prev.url}"><small>← ${L('Vorherige Notiz', 'Previous note')}</small><span>${T(prev)}</span></a>` : '<span></span>'}
+${next ? `<a class="pn next" href="${next.url}"><small>${L('Nächste Notiz', 'Next note')} →</small><span>${T(next)}</span></a>` : '<span></span>'}
 </nav>`;
-      const html = `${head({ title: `${n.main} · Physik Notes`, desc: `${n.main}: Notiz zu ${c.de}.`, css: NOTE_CSS, extra: `<link rel="stylesheet" href="${BASE}/assets/katex/katex.min.css">` })}
+      const html = `${head({ title: `${n.hasEn && n.enMain !== n.main ? n.enMain + ' · ' + n.main : n.main} · Physik Notes`, desc: `${n.main}: Notiz zu ${c.de}.`, css: NOTE_CSS, extra: `<link rel="stylesheet" href="${BASE}/assets/katex/katex.min.css">\n${LANG_EARLY}` })}
 <body>
 <div style="min-height: 100vh; background: #EEF4EE; color: #1D1D1B; font-family: Inter, system-ui, sans-serif; line-height: 1.6; --c: ${c.dot}; --tint: ${c.tint}">
 <div class="wrap">
@@ -804,13 +856,21 @@ ${next ? `<a class="pn next" href="${next.url}"><small>${L('Nächste Notiz', 'Ne
 
 <section class="fade" style="padding: 8px 0 22px; max-width: 860px">
 <p style="display: flex; align-items: center; gap: 10px; margin: 0 0 16px; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #2F6B3E; font-weight: 600"><span aria-hidden="true" style="flex: 0 0 auto; width: 12px; height: 12px; border-radius: 999px; background: ${c.dot}"></span>${L(kickerDe, kickerEn)}</p>
-<h1 class="big" style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 52px; line-height: 1.04; letter-spacing: -0.02em">${rich(n.mainRaw)}</h1>
-${n.en ? `<p style="margin: 10px 0 0; font-family: Newsreader, Georgia, serif; font-style: italic; font-size: 22px; color: #45423C">${esc(n.en)}</p>` : ''}
+<h1 class="big lang-de" style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 52px; line-height: 1.04; letter-spacing: -0.02em">${rich(n.mainRaw)}</h1>
+<h1 class="big lang-en" style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 52px; line-height: 1.04; letter-spacing: -0.02em">${rich(n.enRaw)}</h1>
+${n.en ? `<p class="lang-de" style="margin: 10px 0 0; font-family: Newsreader, Georgia, serif; font-style: italic; font-size: 22px; color: #45423C">${esc(n.en)}</p>` : ''}
+${n.hasEn && n.enMain !== n.main ? `<p class="lang-en" style="margin: 10px 0 0; font-family: Newsreader, Georgia, serif; font-style: italic; font-size: 22px; color: #45423C">German: ${esc(n.main)}</p>` : ''}
 </section>
 
 <div class="layout fade" style="animation-delay: .1s">
 <article class="prose">
+${n.hasEn ? `<div class="lang-de">
 ${n.html}
+</div>
+<div class="lang-en">
+${n.enHtml}
+</div>` : `<p class="lang-en" style="padding: 10px 16px; border-radius: 14px; background: var(--tint); font-size: 15px">This note is only available in German so far.</p>
+${n.html}`}
 </article>
 ${aside}
 </div>
@@ -835,7 +895,7 @@ ${FOOTER}
 // ---------------------------------------------------------------- Dateien kopieren
 function copyAssets() {
   const img = path.join(SRC, IMG_DIR);
-  if (fs.existsSync(img)) for (const f of fs.readdirSync(img)) fs.cpSync(path.join(img, f), path.join(OUT, 'bilder', nfc(f)));
+  for (const dir of [path.join(EN_ROOT, IMG_DIR), img]) if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir)) fs.cpSync(path.join(dir, f), path.join(OUT, 'bilder', nfc(f)));
   const kd = path.join('node_modules', 'katex', 'dist');
   fs.mkdirSync(path.join(OUT, 'assets', 'katex'), { recursive: true });
   fs.cpSync(path.join(kd, 'katex.min.css'), path.join(OUT, 'assets', 'katex', 'katex.min.css'));
@@ -855,4 +915,5 @@ buildNotes();
 const seen = new Map();
 for (const n of notes) { if (seen.has(n.url)) console.warn('Doppelte URL:', n.url, n.name, seen.get(n.url)); seen.set(n.url, n.name); }
 if (unresolved.length) { console.warn(`${unresolved.length} Links ohne Ziel (als Text gelassen):`); for (const u of unresolved.slice(0, 40)) console.warn('  ' + u); }
-console.log(`Fertig: ${notes.length} Notizen, ${COURSES.length} Vorlesungen → ${OUT}/`);
+if (missingEn.length) console.warn(`${missingEn.length} Notizen ohne englische Fassung (zeigen auf Englisch die deutsche):`, missingEn.slice(0, 10).join(', '));
+console.log(`Fertig: ${notes.length} Notizen (${notes.length - missingEn.length} auch auf Englisch), ${COURSES.length} Vorlesungen → ${OUT}/`);

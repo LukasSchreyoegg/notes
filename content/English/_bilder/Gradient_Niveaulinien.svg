@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 320" width="940" height="320" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffffff" />
+    </marker>
+  </defs>
+  <style>.bg{fill:#0b0b0c}.ax{stroke:#3a3a3e;stroke-width:1}.level{stroke:#9a9a9a;stroke-width:1.6;fill:none}.grad{stroke:#fff;stroke-width:2;marker-end:url(#arrow)}.var{font-family:"Times New Roman",Times,serif;font-style:italic;font-size:16px;fill:#fff}.lab{font-size:13px;fill:#9a9a9a}.labw{font-size:13px;fill:#fff}.t1{font-size:15px;fill:#d6d6d6;text-anchor:middle}.t2{font-size:12.5px;fill:#9a9a9a;text-anchor:middle}</style>
+  <rect class="bg" x="10" y="10" width="920" height="300" rx="14" />
+  <line class="ax" x1="80" y1="145" x2="850" y2="145" />
+  <line class="ax" x1="450" y1="280" x2="450" y2="30" />
+  <ellipse class="level" cx="450" cy="145" rx="53.0" ry="30.6" />
+  <ellipse class="level" cx="450" cy="145" rx="75.0" ry="43.3" />
+  <ellipse class="level" cx="450" cy="145" rx="99.2" ry="57.3" />
+  <text class="var" x="838" y="164">x</text>
+  <text class="var" x="461" y="42">y</text>
+  <text class="lab" x="550" y="86">f(x,y) = x² + 3y²</text>
+  <circle cx="525" cy="107.5" r="4.5" fill="#fff" />
+  <text class="labw" x="535" y="117">p = (1, ½)</text>
+  <line class="grad" x1="525" y1="107.5" x2="557" y2="59.5" />
+  <text class="labw" x="563" y="63">∇f(p) = (2, 3)</text>
+  <text class="t1" x="470" y="282">The gradient is perpendicular to the level curve and points toward steepest increase</text>
+  <text class="t2" x="470" y="300">here: f(x,y) = x² + 3y²; the level curve through p has f = 7/4</text>
+</svg>

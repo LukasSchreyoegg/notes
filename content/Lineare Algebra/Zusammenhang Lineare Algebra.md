@@ -68,3 +68,4 @@ Der [[Spektralsatz]] garantiert für reelle symmetrische Matrizen eine orthogona
 ## Fachüberblick
 
 [[Lineare Algebra - Überblick]] enthält Kapitelstruktur und Leitfragen.
+

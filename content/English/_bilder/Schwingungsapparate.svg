@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://c2pa.org/manifest" viewBox="0 0 940 530" width="940" height="530" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9a9a9a" />
+    </marker>
+    <marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffffff" />
+    </marker>
+  </defs>
+  <style>.bg{fill:#0b0b0c}.ax{stroke:#3a3a3e;stroke-width:1}.gr{stroke:#ffffff;stroke-width:2.2;fill:none}.g2{stroke:#9a9a9a;stroke-width:1.8;fill:none}.g3{stroke:#9a9a9a;stroke-width:1.8;fill:none;stroke-dasharray:7 5}.env{stroke:#9a9a9a;stroke-width:1.2;fill:none;stroke-dasharray:4 4}.var{font-family:"Times New Roman",Times,serif;font-style:italic;font-size:16px;fill:#ffffff}.lab{font-size:12.5px;fill:#9a9a9a}.labw{font-size:12.5px;fill:#ffffff}.t1{font-size:14px;fill:#d6d6d6;text-anchor:middle}.t2{font-size:12.5px;fill:#9a9a9a;text-anchor:middle}</style>
+  <g transform="translate(10,10)">
+    <rect class="bg" width="300" height="250" rx="14" />
+    <line x1="100" y1="30" x2="200" y2="30" stroke="#4a4a4a" stroke-width="4" />
+    <path d="M150.0,30.0 L159.0,38.8 L141.0,47.6 L159.0,56.4 L141.0,65.2 L159.0,74.0 L141.0,82.8 L159.0,91.6 L141.0,100.4 L159.0,109.2 L150.0,118.0" stroke="#d6d6d6" stroke-width="1.6" fill="none" />
+    <rect x="128" y="118" width="44" height="34" rx="6" fill="#ffffff" />
+    <text class="var" x="150" y="141" text-anchor="middle" style="fill:#0b0b0c">m</text>
+    <text class="var" x="166.0" y="78.0" text-anchor="start">k</text>
+    <line x1="92" y1="98" x2="126" y2="98" class="env" />
+    <text class="lab" x="88.0" y="102.0" text-anchor="end">unstretched</text>
+    <line x1="92" y1="135" x2="126" y2="135" class="env" />
+    <text class="lab" x="88.0" y="139.0" text-anchor="end">equilibrium position</text>
+    <line x1="108.0" y1="99.0" x2="108.0" y2="133.0" stroke="#9a9a9a" stroke-width="1.4" marker-end="url(#a)" />
+    <text class="var" x="102.0" y="121.0" text-anchor="end">x₀</text>
+    <line x1="195.0" y1="135.0" x2="195.0" y2="100.0" stroke="#ffffff" stroke-width="1.8" marker-end="url(#w)" />
+    <text class="var" x="202.0" y="112.0" text-anchor="start">−kx</text>
+    <line x1="195.0" y1="152.0" x2="195.0" y2="188.0" stroke="#ffffff" stroke-width="1.8" marker-end="url(#w)" />
+    <text class="var" x="202.0" y="185.0" text-anchor="start">mg</text>
+    <text class="t1" x="150" y="220">spring–mass oscillator</text>
+    <text class="t2" x="150" y="239">ω₀ = √(k/m), equilibrium shifted by x₀ = mg/k</text>
+  </g>
+  <g transform="translate(320,10)">
+    <rect class="bg" width="300" height="250" rx="14" />
+    <line x1="120" y1="34" x2="180" y2="34" stroke="#4a4a4a" stroke-width="4" />
+    <line x1="150" y1="34" x2="150" y2="174" class="env" />
+    <line x1="150" y1="34" x2="200.8" y2="148.2" stroke="#d6d6d6" stroke-width="1.6" />
+    <path d="M150,72 A38,38 0 0 0 165.5,68.7" class="thin" fill="none" stroke="#9a9a9a" stroke-width="1.2" />
+    <text class="var" x="156.0" y="92.0" text-anchor="start">θ</text>
+    <text class="var" x="183.4" y="91.1" text-anchor="start">l</text>
+    <circle cx="200.8" cy="148.2" r="10" fill="#ffffff" />
+    <line x1="200.8" y1="158.2" x2="200.8" y2="200.2" stroke="#ffffff" stroke-width="1.8" marker-end="url(#w)" />
+    <text class="var" x="206.8" y="196.2" text-anchor="start">mg</text>
+    <line x1="200.8" y1="148.2" x2="166.1" y2="163.6" stroke="#9a9a9a" stroke-width="1.6" marker-end="url(#a)" />
+    <text class="lab" x="142.8" y="178.2" text-anchor="end">mg sin θ</text>
+    <text class="t1" x="150" y="220">simple pendulum</text>
+    <text class="t2" x="150" y="239">ω₀ = √(g/l)</text>
+  </g>
+  <g transform="translate(630,10)">
+    <rect class="bg" width="300" height="250" rx="14" />
+    <line x1="150" y1="40" x2="150" y2="200" class="env" />
+    <polygon points="133.0,31.3 189.1,185.4 213.5,176.5 157.4,22.4" fill="#ffffff" fill-opacity=".18" stroke="#ffffff" stroke-opacity=".6" />
+    <circle cx="150" cy="40" r="5" fill="#0b0b0c" stroke="#ffffff" stroke-width="2" />
+    <text class="var" x="138.0" y="44.0" text-anchor="end">A</text>
+    <circle cx="176.7" cy="113.3" r="5" fill="#ffffff" />
+    <text class="var" x="188.7" y="117.3" text-anchor="start">S</text>
+    <line x1="135.0" y1="45.5" x2="161.6" y2="118.8" stroke="#9a9a9a" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)" />
+    <text class="var" x="133.3" y="82.6" text-anchor="end">d</text>
+    <line x1="176.7" y1="118.3" x2="176.7" y2="163.3" stroke="#ffffff" stroke-width="1.8" marker-end="url(#w)" />
+    <text class="var" x="182.7" y="159.3" text-anchor="start">mg</text>
+    <path d="M150,70 A30,30 0 0 0 160.3,68.2" fill="none" stroke="#9a9a9a" stroke-width="1.2" />
+    <text class="var" x="155.0" y="90.0" text-anchor="start">θ</text>
+    <text class="t1" x="150" y="220">physical pendulum</text>
+    <text class="t2" x="150" y="239">ω₀ = √(mgd / I_A),  I_A = I_S + md²</text>
+  </g>
+  <g transform="translate(10,270)">
+    <rect class="bg" width="300" height="250" rx="14" />
+    <line x1="35" y1="70" x2="265" y2="70" class="env" />
+    <line x1="52.2" y1="49.2" x2="247.8" y2="90.8" stroke="#ffffff" stroke-width="7" stroke-linecap="round" />
+    <line x1="150" y1="70" x2="138.6" y2="123.8" stroke="#d6d6d6" stroke-width="2" />
+    <circle cx="138.6" cy="123.8" r="11" fill="#ffffff" />
+    <circle cx="150" cy="70" r="5" fill="#0b0b0c" stroke="#ffffff" stroke-width="2" />
+    <text class="var" x="152.0" y="58.0" text-anchor="middle">A</text>
+    <text class="var" x="154.6" y="127.8" text-anchor="start">S</text>
+    <text class="var" x="152.3" y="96.9" text-anchor="start">d</text>
+    <line x1="138.6" y1="134.8" x2="138.6" y2="171.8" stroke="#ffffff" stroke-width="1.8" marker-end="url(#w)" />
+    <text class="var" x="144.6" y="167.8" text-anchor="start">mg</text>
+    <text class="var" x="251.8" y="82.8" text-anchor="start">θ</text>
+    <text class="lab" x="150.0" y="194.0" text-anchor="middle">S below the pivot → stable</text>
+    <text class="t1" x="150" y="220">seesaw</text>
+    <text class="t2" x="150" y="239">ω₀ = √(mgd / I_A)</text>
+  </g>
+  <g transform="translate(320,270)">
+    <rect class="bg" width="300" height="250" rx="14" />
+    <path d="M98,66 L122,66 L122,140 A28,28 0 0 0 178,140 L178,106 L202,106 L202,140 A52,52 0 0 1 98,140 Z" fill="#ffffff" fill-opacity=".28" />
+    <path d="M98,26 L98,140 A52,52 0 0 0 202,140 L202,26 M122,26 L122,140 A28,28 0 0 0 178,140 L178,26" fill="none" stroke="#d6d6d6" stroke-width="1.6" />
+    <line x1="80" y1="86" x2="220" y2="86" class="env" />
+    <text class="lab" x="224.0" y="90.0" text-anchor="start">rest</text>
+    <line x1="86" y1="86" x2="86" y2="66" stroke="#9a9a9a" stroke-width="1.2" marker-end="url(#a)" />
+    <text class="var" x="80.0" y="80.0" text-anchor="end">h</text>
+    <line x1="214" y1="86" x2="214" y2="106" stroke="#9a9a9a" stroke-width="1.2" marker-end="url(#a)" />
+    <text class="var" x="222.0" y="106.0" text-anchor="start">h</text>
+    <text class="t1" x="150" y="220">U-tube</text>
+    <text class="t2" x="150" y="239">column length L:  ω₀ = √(2g/L)</text>
+  </g>
+  <g transform="translate(630,270)">
+    <rect class="bg" width="300" height="250" rx="14" />
+    <line x1="120" y1="30" x2="180" y2="30" stroke="#4a4a4a" stroke-width="4" />
+    <line x1="150" y1="30" x2="150" y2="118" stroke="#d6d6d6" stroke-width="1.6" />
+    <text class="var" x="158.0" y="76.0" text-anchor="start">D</text>
+    <ellipse cx="150" cy="124" rx="70" ry="17" fill="#ffffff" fill-opacity=".2" stroke="#ffffff" stroke-opacity=".7" />
+    <text class="var" x="228.0" y="128.0" text-anchor="start">I</text>
+    <path d="M95,150 A70,22 0 0 0 205,150" fill="none" stroke="#9a9a9a" stroke-width="1.4" marker-end="url(#a)" />
+    <text class="var" x="150.0" y="186.0" text-anchor="middle">θ</text>
+    <text class="t1" x="150" y="220">torsion pendulum (rotational oscillation)</text>
+    <text class="t2" x="150" y="239">ω₀ = √(D/I)</text>
+  </g>
+  <metadata>
+    <ns1:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiODM5MTdiZS1iZjQwLTQ4ZTMtYmJjNC01NjAyMjY2YTYwNDIAAAADl2p1bWIAAAApanVtZGMyYxMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEw1gG8ktqq5x7hlW1lfQL8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyNTlkMzk5MC04MmE4LTRmMTMtODlkMC03YjNjZDhmMzM2MzJscmVsYxRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNofB3Wz/cJSgQJdJlabPWGawAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZxRlcnOha2luZ3JlZGllbnRzgaJjdxJseC1zZWxmI2p1bWJmPWMycGEuYxNzZxJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg8bb3rEWFZg1yJ8xxH72BGkrl5zhwBWwtmH+M+Vw6AAOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZxNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaxMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZxIgYW5kIG1heSBoYxZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubxNvZnR3YxJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBq3tMCmR49Lpj4wBSzRO0cAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOfHJO4f+4ITsDc4jv9FjjcGYtwVegJyxI+WG3uCNMUKZG5hbWVuanVtYmYgbWFuaWZlc3RqZxhjbHVzaW9uc4GiZxN0YxJ0GR4OZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dxJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmI4MzkxN2JlLWJmNDAtNDhlMy1iYmM0LTU2MDIyNjZhNjA0Mi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bxA6aWlkOjFhZTgwZWU2LWEyYmQtNGQ3My04YWRlLTlhNDU3Mjk3YjMyMnJjcmVhdGVkx2Fzc2VydGlvbnODomN1cmx4LxNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYxNoWCDxtvesRYVmDxInzFcfvYEaSuxnOHAFbC2Yf4z5xDoAA6JjdxJseCpzZWxmI2p1bWJmPWMycGEuYxNzZxJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggHE243rAxY7vi4j/Notd/sm6G11Is84d0xg+mQoDt+R6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYxNoLmRhdGFkaGFzaFgg8/sjZqHGSH6QSbzxz0uFddh/eyAjvwoyBlxACuln4FB0Y2xhaW1fZ2VuZxJhdG9yx2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5Suwx0LemFisBM3dkd/3cyjxFA3Qo5S46fx0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoxgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHxxMIwCgYIKoZIzj0EAwMDZwAwZAIwMxMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArxyTwFAZfKrPzxF2vPoJNf1+UCdg1xGAjBwx1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuixjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQG+04SqRqyBxQxm+oD0gk8L/1fgg7vlaUuogv+6mZ4J8j5aZeI0T4qNi0BAm7n1W3jrxCWi/1THNvd7yGiD4FMI=</ns1:manifest>
+  </metadata>
+</svg>

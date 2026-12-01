@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
+  <style>.bg{fill:#0b0b0c}.ln{stroke:#3a3a3e;stroke-width:1.5}.pill{fill:#121214;stroke:#4a4a4a;stroke-width:1}.ctr{fill:#ffffff}.nt{font-family:"Times New Roman",Times,serif;font-size:17px;fill:#ffffff;text-anchor:middle;dominant-baseline:middle}.ct{font-size:15px;font-weight:600;fill:#0b0b0c;text-anchor:middle;dominant-baseline:middle}.cap{font-size:13px;fill:#9a9a9a;text-anchor:middle}</style>
+  <rect class="bg" width="940" height="440" rx="14" />
+  <line class="ln" x1="470" y1="205" x2="470.0" y2="55.0" />
+  <line class="ln" x1="470" y1="205" x2="703.3" y2="98.9" />
+  <line class="ln" x1="470" y1="205" x2="800.0" y2="205.0" />
+  <line class="ln" x1="470" y1="205" x2="703.3" y2="311.1" />
+  <line class="ln" x1="470" y1="205" x2="470.0" y2="355.0" />
+  <line class="ln" x1="470" y1="205" x2="236.7" y2="311.1" />
+  <line class="ln" x1="470" y1="205" x2="140.0" y2="205.0" />
+  <line class="ln" x1="470" y1="205" x2="236.7" y2="98.9" />
+  <rect class="pill" x="350.0" y="35.0" width="240" height="40" rx="20" />
+  <text class="nt" x="470.0" y="55.0">det A ≠ 0</text>
+  <rect class="pill" x="583.3" y="78.9" width="240" height="40" rx="20" />
+  <text class="nt" x="703.3" y="98.9">rg(A) = n</text>
+  <rect class="pill" x="680.0" y="185.0" width="240" height="40" rx="20" />
+  <text class="nt" x="800.0" y="205.0">columns are linearly independent</text>
+  <rect class="pill" x="583.3" y="291.1" width="240" height="40" rx="20" />
+  <text class="nt" x="703.3" y="311.1">Ax = b always has a unique solution</text>
+  <rect class="pill" x="350.0" y="335.0" width="240" height="40" rx="20" />
+  <text class="nt" x="470.0" y="355.0">Kern(A) = {0}</text>
+  <rect class="pill" x="116.7" y="291.1" width="240" height="40" rx="20" />
+  <text class="nt" x="236.7" y="311.1">0 is not an eigenvalue</text>
+  <rect class="pill" x="20.0" y="185.0" width="240" height="40" rx="20" />
+  <text class="nt" x="140.0" y="205.0">A is bijective</text>
+  <rect class="pill" x="116.7" y="78.9" width="240" height="40" rx="20" />
+  <text class="nt" x="236.7" y="98.9">Gaussian elimination ends at Iₙ</text>
+  <rect class="ctr" x="375" y="179" width="190" height="52" rx="26" />
+  <text class="ct" x="470" y="205">A is invertible</text>
+  <text class="cap" x="470" y="422">For A ∈ Kⁿˣⁿ, all eight statements are equivalent. If det A = 0, they all fail together.</text>
+</svg>

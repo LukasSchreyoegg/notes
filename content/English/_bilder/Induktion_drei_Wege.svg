@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://c2pa.org/manifest" viewBox="0 0 940 290" width="940" height="290" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9a9a9a" />
+    </marker>
+    <marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffffff" />
+    </marker>
+  </defs>
+  <style>.bg{fill:#0b0b0c}.ax{stroke:#3a3a3e;stroke-width:1}.gr{stroke:#ffffff;stroke-width:2.2;fill:none}.g2{stroke:#9a9a9a;stroke-width:1.8;fill:none}.g3{stroke:#9a9a9a;stroke-width:1.8;fill:none;stroke-dasharray:7 5}.env{stroke:#9a9a9a;stroke-width:1.2;fill:none;stroke-dasharray:4 4}.var{font-family:"Times New Roman",Times,serif;font-style:italic;font-size:16px;fill:#ffffff}.lab{font-size:12.5px;fill:#9a9a9a}.labw{font-size:12.5px;fill:#ffffff}.t1{font-size:14px;fill:#d6d6d6;text-anchor:middle}.t2{font-size:12.5px;fill:#9a9a9a;text-anchor:middle}</style>
+  <g transform="translate(10,10)">
+    <rect class="bg" width="300" height="270" rx="14" />
+    <ellipse cx="165" cy="110" rx="9" ry="40" fill="none" stroke="#d6d6d6" stroke-width="1.6" />
+    <ellipse cx="181" cy="110" rx="9" ry="40" fill="none" stroke="#d6d6d6" stroke-width="1.6" />
+    <ellipse cx="197" cy="110" rx="9" ry="40" fill="none" stroke="#d6d6d6" stroke-width="1.6" />
+    <ellipse cx="213" cy="110" rx="9" ry="40" fill="none" stroke="#d6d6d6" stroke-width="1.6" />
+    <ellipse cx="229" cy="110" rx="9" ry="40" fill="none" stroke="#d6d6d6" stroke-width="1.6" />
+    <ellipse cx="245" cy="110" rx="9" ry="40" fill="none" stroke="#d6d6d6" stroke-width="1.6" />
+    <path d="M157,150 L157,195 L253,195 L253,150" fill="none" stroke="#d6d6d6" stroke-width="1.4" />
+    <circle cx="205" cy="195" r="15" fill="#0b0b0c" stroke="#ffffff" stroke-width="1.6" />
+    <line x1="205" y1="195" x2="214" y2="185" stroke="#ffffff" stroke-width="1.6" />
+    <rect x="30" y="96" width="44" height="28" rx="4" fill="#ffffff" />
+    <rect x="74" y="96" width="44" height="28" rx="4" fill="#4a4a4a" />
+    <text class="lab" x="52.0" y="115.0" text-anchor="middle" style="fill:#0b0b0c;font-weight:600">S</text>
+    <text class="labw" x="96.0" y="115.0" text-anchor="middle" style="font-weight:600">N</text>
+    <line x1="74" y1="80" x2="124" y2="80" stroke="#ffffff" stroke-width="1.8" marker-end="url(#w)" />
+    <text class="var" x="98.0" y="72.0" text-anchor="middle">v</text>
+    <path d="M120,84 C140,89.2 150,94.4 160,97.0" fill="none" stroke="#9a9a9a" stroke-width="1.1" stroke-dasharray="3 3" />
+    <path d="M120,110 C140,110.0 150,110.0 160,110.0" fill="none" stroke="#9a9a9a" stroke-width="1.1" stroke-dasharray="3 3" />
+    <path d="M120,136 C140,130.8 150,125.6 160,123.0" fill="none" stroke="#9a9a9a" stroke-width="1.1" stroke-dasharray="3 3" />
+    <text class="lab" x="205.0" y="226.0" text-anchor="middle">U_ind</text>
+    <text class="t1" x="150" y="240">field changes</text>
+    <text class="t2" x="150" y="259">moving magnet: deflection · stationary magnet: none</text>
+  </g>
+  <g transform="translate(320,10)">
+    <rect class="bg" width="300" height="270" rx="14" />
+    <line x1="40" y1="60" x2="275" y2="60" stroke="#d6d6d6" stroke-width="2" />
+    <line x1="40" y1="170" x2="275" y2="170" stroke="#d6d6d6" stroke-width="2" />
+    <path d="M40.0,60.0 L47.0,71.0 L33.0,82.0 L47.0,93.0 L33.0,104.0 L47.0,115.0 L33.0,126.0 L47.0,137.0 L33.0,148.0 L47.0,159.0 L40.0,170.0" fill="none" stroke="#d6d6d6" stroke-width="1.6" />
+    <text class="var" x="24.0" y="120.0" text-anchor="end">R</text>
+    <rect x="48" y="62" width="132" height="106" fill="#ffffff" fill-opacity=".10" />
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="64" cy="80" r="5" fill="none" />
+      <line x1="60.5" y1="76.5" x2="67.5" y2="83.5" />
+      <line x1="60.5" y1="83.5" x2="67.5" y2="76.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="64" cy="106" r="5" fill="none" />
+      <line x1="60.5" y1="102.5" x2="67.5" y2="109.5" />
+      <line x1="60.5" y1="109.5" x2="67.5" y2="102.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="64" cy="132" r="5" fill="none" />
+      <line x1="60.5" y1="128.5" x2="67.5" y2="135.5" />
+      <line x1="60.5" y1="135.5" x2="67.5" y2="128.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="64" cy="158" r="5" fill="none" />
+      <line x1="60.5" y1="154.5" x2="67.5" y2="161.5" />
+      <line x1="60.5" y1="161.5" x2="67.5" y2="154.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="90" cy="80" r="5" fill="none" />
+      <line x1="86.5" y1="76.5" x2="93.5" y2="83.5" />
+      <line x1="86.5" y1="83.5" x2="93.5" y2="76.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="90" cy="106" r="5" fill="none" />
+      <line x1="86.5" y1="102.5" x2="93.5" y2="109.5" />
+      <line x1="86.5" y1="109.5" x2="93.5" y2="102.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="90" cy="132" r="5" fill="none" />
+      <line x1="86.5" y1="128.5" x2="93.5" y2="135.5" />
+      <line x1="86.5" y1="135.5" x2="93.5" y2="128.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="90" cy="158" r="5" fill="none" />
+      <line x1="86.5" y1="154.5" x2="93.5" y2="161.5" />
+      <line x1="86.5" y1="161.5" x2="93.5" y2="154.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="116" cy="80" r="5" fill="none" />
+      <line x1="112.5" y1="76.5" x2="119.5" y2="83.5" />
+      <line x1="112.5" y1="83.5" x2="119.5" y2="76.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="116" cy="106" r="5" fill="none" />
+      <line x1="112.5" y1="102.5" x2="119.5" y2="109.5" />
+      <line x1="112.5" y1="109.5" x2="119.5" y2="102.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="116" cy="132" r="5" fill="none" />
+      <line x1="112.5" y1="128.5" x2="119.5" y2="135.5" />
+      <line x1="112.5" y1="135.5" x2="119.5" y2="128.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="116" cy="158" r="5" fill="none" />
+      <line x1="112.5" y1="154.5" x2="119.5" y2="161.5" />
+      <line x1="112.5" y1="161.5" x2="119.5" y2="154.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="142" cy="80" r="5" fill="none" />
+      <line x1="138.5" y1="76.5" x2="145.5" y2="83.5" />
+      <line x1="138.5" y1="83.5" x2="145.5" y2="76.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="142" cy="106" r="5" fill="none" />
+      <line x1="138.5" y1="102.5" x2="145.5" y2="109.5" />
+      <line x1="138.5" y1="109.5" x2="145.5" y2="102.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="142" cy="132" r="5" fill="none" />
+      <line x1="138.5" y1="128.5" x2="145.5" y2="135.5" />
+      <line x1="138.5" y1="135.5" x2="145.5" y2="128.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="142" cy="158" r="5" fill="none" />
+      <line x1="138.5" y1="154.5" x2="145.5" y2="161.5" />
+      <line x1="138.5" y1="161.5" x2="145.5" y2="154.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="168" cy="80" r="5" fill="none" />
+      <line x1="164.5" y1="76.5" x2="171.5" y2="83.5" />
+      <line x1="164.5" y1="83.5" x2="171.5" y2="76.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="168" cy="106" r="5" fill="none" />
+      <line x1="164.5" y1="102.5" x2="171.5" y2="109.5" />
+      <line x1="164.5" y1="109.5" x2="171.5" y2="102.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="168" cy="132" r="5" fill="none" />
+      <line x1="164.5" y1="128.5" x2="171.5" y2="135.5" />
+      <line x1="164.5" y1="135.5" x2="171.5" y2="128.5" />
+    </g>
+    <g stroke="#9a9a9a" stroke-width="1.2">
+      <circle cx="168" cy="158" r="5" fill="none" />
+      <line x1="164.5" y1="154.5" x2="171.5" y2="161.5" />
+      <line x1="164.5" y1="161.5" x2="171.5" y2="154.5" />
+    </g>
+    <line x1="182" y1="52" x2="182" y2="178" stroke="#ffffff" stroke-width="6" stroke-linecap="round" />
+    <line x1="192" y1="115" x2="240" y2="115" stroke="#ffffff" stroke-width="1.8" marker-end="url(#w)" />
+    <text class="var" x="214.0" y="107.0" text-anchor="middle">v</text>
+    <text class="var" x="198.0" y="196.0" text-anchor="start">L</text>
+    <line x1="196" y1="62" x2="196" y2="168" stroke="#9a9a9a" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)" stroke-dasharray="2 3" />
+    <text class="lab" x="114.0" y="198.0" text-anchor="middle">A(t) grows</text>
+    <text class="lab" x="258.0" y="92.0" text-anchor="middle">B ⊗</text>
+    <text class="t1" x="150" y="240">area changes</text>
+    <text class="t2" x="150" y="259">U_ind = B·L·v</text>
+  </g>
+  <g transform="translate(630,10)">
+    <rect class="bg" width="300" height="270" rx="14" />
+    <line x1="30" y1="55" x2="270" y2="55" stroke="#4a4a4a" stroke-width="1.2" marker-end="url(#a)" />
+    <line x1="30" y1="85" x2="270" y2="85" stroke="#4a4a4a" stroke-width="1.2" marker-end="url(#a)" />
+    <line x1="30" y1="115" x2="270" y2="115" stroke="#4a4a4a" stroke-width="1.2" marker-end="url(#a)" />
+    <line x1="30" y1="145" x2="270" y2="145" stroke="#4a4a4a" stroke-width="1.2" marker-end="url(#a)" />
+    <line x1="30" y1="175" x2="270" y2="175" stroke="#4a4a4a" stroke-width="1.2" marker-end="url(#a)" />
+    <text class="var" x="262.0" y="47.0" text-anchor="end">B</text>
+    <line x1="150" y1="35" x2="150" y2="200" stroke="#9a9a9a" stroke-width="1.2" stroke-dasharray="5 4" />
+    <ellipse cx="150" cy="115" rx="38" ry="70" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-width="2" />
+    <path d="M118,210 A40,10 0 0 0 182,210" fill="none" stroke="#9a9a9a" stroke-width="1.4" marker-end="url(#a)" />
+    <text class="var" x="194.0" y="214.0" text-anchor="start">ωt</text>
+    <text class="t1" x="150" y="240">angle changes</text>
+    <text class="t2" x="150" y="259">Φ = BA cos ωt → U = BAω sin ωt</text>
+  </g>
+  <metadata>
+    <ns1:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiMGMwOTBhYi02NWYzLTQyMGEtOTFhMy1mMjFhYTlkOWI4NTcAAAADl2p1bWIAAAApanVtZGMyYxMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaI59cx1LT5ykKtAAw5hZ4i8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyZDlmNGM4MC1hNmE2LTRmZjgtYWJkZC1kOGY4YWMzZTY4NDlscmVsYxRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoQQBieLbyuTlAFDbfVTA8sgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZxRlcnOha2luZ3JlZGllbnRzgaJjdxJseC1zZWxmI2p1bWJmPWMycGEuYxNzZxJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg3/v0cEpxTRGLa2OGpb921VH2FIzeBEUH+CDIqkINeKCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZxNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaxMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZxIgYW5kIG1heSBoYxZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubxNvZnR3YxJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaA59H3t9kZ/J/PVEl1SY4WkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMxRgO3t8LxGdObzOTwBihuIgKLwWomTcspYZ1LFreZ1ZG5hbWVuanVtYmYgbWFuaWZlc3RqZxhjbHVzaW9uc4GiZxN0YxJ0GSRNZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dxJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmIwYzA5MGFiLTY1ZjMtNDIwYS05MWEzLWYyMWFhOWQ5Yjg1Ny9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bxA6aWlkOjhiMTQ2YjcxLTAxNWQtNGE4Yi1iNTdmLTgyYjM0MDNlMjNjZHJjcmVhdGVkx2Fzc2VydGlvbnODomN1cmx4LxNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYxNoWCDf+/RwSnFNEYtrY4alv3bVUfYUjN4ERQf4IMiqQg14oKJjdxJseCpzZWxmI2p1bWJmPWMycGEuYxNzZxJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg/L0xf1CLNaRh3sNmUYiOUeDs3ROmyE+fVgQ2RxDx/i2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYxNoLmRhdGFkaGFzaFgg5oZLrAD6TnTn6yC6dy9LK14GuJ3guSUMmNlxkd+lI5V0Y2xhaW1fZ2VuZxJhdG9yx2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5Suwx0LemFisBM3dkd/3cyjxFA3Qo5S46fx0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoxgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHxxMIwCgYIKoZIzj0EAwMDZwAwZAIwMxMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArxyTwFAZfKrPzxF2vPoJNf1+UCdg1xGAjBwx1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuixjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQIs5Z6hZNMkFZezZTjt5iCaFK40BfHzKCA+NQFouxTs4+KLki9qLxzJhHiggA3wikFONkdvDlIvzU2DaH4q0QYM=</ns1:manifest>
+  </metadata>
+</svg>
