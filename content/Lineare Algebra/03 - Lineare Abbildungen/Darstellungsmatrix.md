@@ -7,6 +7,9 @@ tags: [lineare-algebra, darstellungsmatrix]
 ---
 # Darstellungsmatrix (matrix representation)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/linear-algebra-visualizations/linear-maps/)
+
 Eine Darstellungsmatrix übersetzt eine [[Lineare Abbildung|lineare Abbildung]] in eine Rechenvorschrift für Koordinaten.
 
 ## Definition

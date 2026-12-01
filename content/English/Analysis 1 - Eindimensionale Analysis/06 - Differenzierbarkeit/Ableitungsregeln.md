@@ -8,6 +8,9 @@ language: en
 ---
 # Differentiation rules
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/derivative/)
+
 Differentiation rules turn limits of difference quotients into a practical calculus. They follow from the definition and combine local rates systematically.
 
 ## Core rules

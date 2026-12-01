@@ -6,6 +6,9 @@ tags: [theoretische-physik, mechanik, lagrange]
 ---
 # Lagrange-Formalismus (Lagrange-Gleichungen 2. Art)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/analytical-mechanics/least-action/)
+
 Statt Kräfte als Vektoren zu zerlegen, schreibt man zwei Skalare hin, kinetische und potentielle Energie, und leitet ab. Zwangskräfte wie die Seilkraft tauchen gar nicht erst auf.
 
 ![[Newton_vs_Lagrange.svg]]

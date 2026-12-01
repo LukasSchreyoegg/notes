@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, magnetostatik]
 ---
 # Hall-Effekt (Hall effect)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/charged-particles/hall/)
+
 Ein Magnetfeld lenkt bewegte Ladungsträger seitlich ab. Dadurch baut sich quer zum Strom eine Spannung auf: die Hall-Spannung.
 
 ## Entstehung

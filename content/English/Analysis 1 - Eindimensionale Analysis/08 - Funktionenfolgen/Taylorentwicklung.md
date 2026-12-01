@@ -8,6 +8,9 @@ language: en
 ---
 # Taylor expansion
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/taylor/)
+
 A Taylor polynomial approximates a smooth function near a chosen point using its derivatives there. It turns local behavior into an explicit polynomial.
 
 ## Formula

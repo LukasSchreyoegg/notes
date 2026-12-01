@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, schwingungen]
 ---
 # Gekoppelte Schwingkreise (coupled resonant circuits)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/ac-circuits/coupled/)
+
 Zwei Schwingkreise tauschen Energie über ein gemeinsames Magnetfeld aus. Statt einer Eigenfrequenz besitzt das Gesamtsystem mehrere Normalmoden.
 
 ## Zwei identische, induktiv gekoppelte Kreise

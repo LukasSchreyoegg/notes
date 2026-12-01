@@ -7,6 +7,9 @@ tags: [analysis, english]
 language: en
 ---
 # Constrained extrema and Lagrange multipliers
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/lagrange/)
+
 To find extrema of $f(x)$ subject to $g(x)=c$, look for points where changing $x$ along the constraint cannot improve $f$. At a regular constrained extremum, the gradients are parallel:
 $$\nabla f(a)=\lambda\nabla g(a).$$
 The multiplier $\lambda$ measures how sensitive the optimal value is to a small change in the constraint level.

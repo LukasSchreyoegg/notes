@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, energie]
 ---
 # Arbeit (work)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/energy-momentum/energy-landscape/)
+
 Arbeit misst, wie viel Energie eine Kraft bei einer Verschiebung überträgt. Entscheidend ist nur der Kraftanteil in Bewegungsrichtung.
 
 ## Definition

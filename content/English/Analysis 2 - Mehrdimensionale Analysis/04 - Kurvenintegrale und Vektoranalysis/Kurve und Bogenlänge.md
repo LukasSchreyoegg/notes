@@ -7,6 +7,9 @@ tags: [analysis, english]
 language: en
 ---
 # Curves and arc length
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/curves/)
+
 A parametrized curve is a map $\gamma:[a,b]\to\mathbb R^n$. The parameter describes how a point moves along the path; different parametrizations can trace the same geometric curve at different speeds.
 
 For a continuously differentiable curve, its speed is $\|\gamma'(t)\|$ and its length is

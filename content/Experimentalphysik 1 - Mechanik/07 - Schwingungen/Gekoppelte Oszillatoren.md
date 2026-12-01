@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, schwingungen]
 ---
 # Gekoppelte Oszillatoren (coupled oscillators)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/oscillations/coupled-pendulums/)
+
 Bei gekoppelten Oszillatoren beeinflusst die Bewegung des einen die Kraft auf den anderen. Das System lässt sich in Normalmoden zerlegen, die jeweils mit einer eigenen Frequenz schwingen.
 
 ## Zwei gleiche Massen

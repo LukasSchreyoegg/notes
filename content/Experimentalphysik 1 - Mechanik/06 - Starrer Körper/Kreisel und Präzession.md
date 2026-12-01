@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, rotation]
 ---
 # Kreisel und Präzession (gyroscope and precession)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/rigid-body/gyroscope/)
+
 Ein schnell rotierender Kreisel kippt unter einem seitlichen Drehmoment nicht sofort in Kraftrichtung. Das Drehmoment ändert den Drehimpuls und dreht dessen Richtung: Der Kreisel präzediert.
 
 ## Grundgleichung

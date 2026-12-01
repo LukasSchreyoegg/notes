@@ -6,6 +6,9 @@ tags: [analysis, satz]
 ---
 # Mittelwertsatz (mean value theorem)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/derivative/)
+
 Irgendwo zwischen $a$ und $b$ ist die Steigung genau so groß wie die durchschnittliche Steigung.
 
 ## Aussage

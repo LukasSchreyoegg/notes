@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, wellen]
 ---
 # Brechungsindex (refractive index)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/optics-visualizations/fresnel-brewster/)
+
 Der Brechungsindex sagt, wie stark sich die Phasengeschwindigkeit einer elektromagnetischen Welle im Material gegenüber dem Vakuum verringert.
 
 ## Definition

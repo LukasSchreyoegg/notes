@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, wechselstrom]
 ---
 # Filterschaltungen (electrical filters)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/ac-circuits/ac-elements/)
+
 Ein Filter lässt bestimmte Frequenzen weitgehend durch und dämpft andere. Schon ein Widerstand und ein Kondensator bilden einen frequenzabhängigen Spannungsteiler.
 
 ## RC-Tiefpass

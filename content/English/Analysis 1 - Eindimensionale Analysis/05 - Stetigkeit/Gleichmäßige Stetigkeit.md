@@ -8,6 +8,9 @@ language: en
 ---
 # Uniform continuity
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/continuity/)
+
 Uniform continuity uses one input tolerance for the entire domain. Ordinary continuity allows that tolerance to depend on the point.
 
 ## Definition

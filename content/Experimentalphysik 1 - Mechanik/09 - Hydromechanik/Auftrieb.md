@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, strömung]
 ---
 # Auftrieb (buoyancy)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/fluids/buoyancy/)
+
 Ein Körper in einer Flüssigkeit erfährt eine nach oben gerichtete Kraft, weil der Druck unten größer ist als oben. Ihr Betrag entspricht dem Gewicht der verdrängten Flüssigkeit.
 
 ## Archimedisches Prinzip

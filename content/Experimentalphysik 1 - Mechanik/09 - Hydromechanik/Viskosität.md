@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, strömung]
 ---
 # Viskosität (viscosity)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/fluids/viscous-flow/)
+
 Viskosität beschreibt die innere Reibung einer Flüssigkeit oder eines Gases: Benachbarte Schichten bremsen sich, wenn sie unterschiedlich schnell fließen.
 
 ## Newtonsches Fluid

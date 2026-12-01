@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Riemann-Integral (Riemann integral)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/integral/)
+
 Das bestimmte Integral sammelt die Beiträge $f(x)\,dx$ über ein Intervall. Geometrisch ist es die vorzeichenbehaftete Fläche zwischen Graph und $x$-Achse.
 
 ![[Riemann_Integral_Flaeche.svg]]

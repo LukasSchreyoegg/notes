@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, magnetostatik]
 ---
 # Lorentzkraft (Lorentz force)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/charged-particles/lorentz/)
+
 Ein Magnetfeld lenkt bewegte Ladungen ab. Die magnetische Kraft steht immer senkrecht zur Geschwindigkeit und zum Feld; sie ändert daher die Richtung, aber verrichtet keine Arbeit.
 
 ## Kraft auf eine Ladung

@@ -11,6 +11,9 @@ language: en
 ![[Determinante_Auswahlen.svg]]
 # Determinant
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/linear-algebra-visualizations/linear-maps/)
+
 The determinant is a signed volume-scaling factor for a square linear map. Its sign records orientation; its magnitude records how much volume changes.
 
 ## Core properties

@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik, starrer-koerper]
 ---
 # Euler-Gleichungen (Euler equations for rigid bodies)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/rigid-body/free-rotation/)
+
 Die Euler-Gleichungen sind Newtons Drehgesetz in einem mitrotierenden körperfesten Koordinatensystem. Dort ist der Trägheitstensor konstant, aber die Basis selbst dreht sich.
 
 ## Drehgesetz im Körperrahmen

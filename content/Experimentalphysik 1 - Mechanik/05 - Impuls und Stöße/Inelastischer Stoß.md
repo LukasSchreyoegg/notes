@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, impuls]
 ---
 # Inelastischer Stoß (inelastic collision)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/energy-momentum/collisions/)
+
 Bei einem inelastischen Stoß bleibt der Gesamtimpuls erhalten, aber ein Teil der kinetischen Energie wird in Verformung, Wärme oder Schall umgewandelt.
 
 ## Vollständig inelastischer Stoß

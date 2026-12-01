@@ -9,6 +9,9 @@ language: en
 
 ![[Gradient_Niveaulinien.svg]]
 # The gradient
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/gradient/)
+
 For a scalar-valued function, the gradient collects all first partial derivatives into a vector:
 $$\nabla f=(\partial_1f,\ldots,\partial_nf).$$
 It points in the direction of steepest increase, and its length gives the largest rate of increase among unit directions. The directional derivative is $D_vf=\nabla f\cdot v$ when $f$ is differentiable.

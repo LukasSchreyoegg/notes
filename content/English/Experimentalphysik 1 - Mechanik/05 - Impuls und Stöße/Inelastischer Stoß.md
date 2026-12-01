@@ -8,6 +8,9 @@ language: en
 ---
 # Inelastic collisions
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/energy-momentum/collisions/)
+
 Momentum is conserved in an isolated collision, but kinetic energy is not generally conserved. In a perfectly inelastic collision, the objects stick together. Their shared final velocity is
 $$v_f=\frac{m_1u_1+m_2u_2}{m_1+m_2}.$$
 

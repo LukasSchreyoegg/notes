@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, elektrostatik]
 ---
 # Gaußsches Gesetz (Gauss's law)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/electrostatics/gauss-law/)
+
 Der elektrische Fluss durch eine geschlossene Fläche hängt nur von der eingeschlossenen Gesamtladung ab. Mit Symmetrie lässt sich daraus das Feld besonders schnell bestimmen.
 
 ## Aussage

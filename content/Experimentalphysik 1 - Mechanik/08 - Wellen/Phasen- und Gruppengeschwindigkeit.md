@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, wellen]
 ---
 # Phasen- und Gruppengeschwindigkeit (phase and group velocity)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/waves/wave-packet/)
+
 Die Phasengeschwindigkeit verfolgt einen einzelnen Wellenberg. Die Gruppengeschwindigkeit beschreibt, wie sich die Hüllkurve eines Wellenpakets ausbreitet.
 
 ## Definitionen

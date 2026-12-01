@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, rotation]
 ---
 # Rollbewegung (rolling motion)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/rigid-body/rolling/)
+
 Beim Rollen ohne Gleiten kombiniert ein Körper Translation und Rotation. Der Berührpunkt mit dem Boden ist relativ zum Boden momentan in Ruhe.
 
 ## Rollbedingung

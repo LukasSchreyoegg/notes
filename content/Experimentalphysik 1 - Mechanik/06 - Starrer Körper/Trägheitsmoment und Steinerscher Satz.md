@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, rotation]
 ---
 # Trägheitsmoment und Steinerscher Satz (moment of inertia)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/rigid-body/free-rotation/)
+
 Das Trägheitsmoment misst, wie schwer ein Körper um eine bestimmte Achse in Drehung zu versetzen ist. Masse weit von der Achse zählt besonders stark.
 
 ## Definition

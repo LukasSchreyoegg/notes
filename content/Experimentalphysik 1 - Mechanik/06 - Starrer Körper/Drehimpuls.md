@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, rotation]
 ---
 # Drehimpuls (angular momentum)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/orbits/kepler/)
+
 Drehimpuls ist der Impuls der Drehbewegung. Ein äußeres Drehmoment ändert ihn; ohne äußeres Drehmoment bleibt der Gesamtdrehimpuls erhalten.
 
 ## Definition

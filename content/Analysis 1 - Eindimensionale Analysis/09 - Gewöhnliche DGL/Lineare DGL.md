@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Lineare DGL (linear ordinary differential equation)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/ode/)
+
 Eine lineare DGL erster Ordnung hat die unbekannte Funktion und ihre Ableitung nur linear. Der integrierende Faktor macht die linke Seite zu einer Produktableitung.
 
 ## Standardform

@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Lokale Extrema (local extrema)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/derivative/)
+
 Ein lokales Extremum ist ein Hoch- oder Tiefpunkt im Vergleich zu nahegelegenen Stellen. Ableitungen liefern Kandidaten, aber jeder Kandidat muss geprüft werden.
 
 ## Kandidaten finden

@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik, starrer-koerper]
 ---
 # Symmetrischer Kreisel und Euler-Winkel (symmetric top and Euler angles)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/rigid-body/gyroscope/)
+
 Ein symmetrischer Kreisel hat zwei gleiche Hauptträgheitsmomente, $I_1=I_2=I$, und eine ausgezeichnete Symmetrieachse mit Moment $I_3$. Euler-Winkel beschreiben, wie seine Achse im Raum liegt und wie der Körper um sie rotiert.
 
 ## Winkel und Energie

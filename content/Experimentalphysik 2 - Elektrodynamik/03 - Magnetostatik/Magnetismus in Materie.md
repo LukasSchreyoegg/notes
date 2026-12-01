@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, magnetostatik]
 ---
 # Magnetismus in Materie (magnetic materials)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/magnetic-fields/materials/)
+
 Materie verändert das angelegte Magnetfeld, weil mikroskopische magnetische Momente auf das Feld reagieren. Die Antwort hängt von der Struktur des Materials ab.
 
 ## Magnetisierung und Feld

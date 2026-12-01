@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik, schwingungen]
 ---
 # Normalmoden (normal modes)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/oscillations/coupled-pendulums/)
+
 Eine Normalmode ist eine kollektive Schwingungsform, bei der alle Koordinaten mit derselben Frequenz schwingen. Beliebige kleine Bewegungen entstehen als Überlagerung dieser einfachen Grundbewegungen.
 
 ## Eigenwertproblem

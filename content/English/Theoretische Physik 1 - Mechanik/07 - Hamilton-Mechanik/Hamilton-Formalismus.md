@@ -8,6 +8,9 @@ language: en
 ---
 # Hamiltonian mechanics
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/analytical-mechanics/phase-space/)
+
 Define generalized momenta $p_i=\partial L/\partial\dot q_i$ and the Hamiltonian $H=\sum_i p_i\dot q_i-L$. When the transformation is regular, motion follows Hamilton's equations:
 $$\dot q_i=\frac{\partial H}{\partial p_i},\qquad \dot p_i=-\frac{\partial H}{\partial q_i}.$$
 

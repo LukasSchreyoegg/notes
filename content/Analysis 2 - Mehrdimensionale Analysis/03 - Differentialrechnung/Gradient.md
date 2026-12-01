@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Gradient (gradient)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/gradient/)
+
 Der Gradient einer skalaren Funktion zeigt in die Richtung des stärksten Anstiegs. Seine Länge ist die maximale Steigung pro Längeneinheit.
 
 ![[Gradient_Niveaulinien.svg]]

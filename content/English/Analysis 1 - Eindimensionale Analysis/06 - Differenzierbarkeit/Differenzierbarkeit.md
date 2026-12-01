@@ -8,6 +8,9 @@ language: en
 ---
 # Differentiability
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/derivative/)
+
 A function is differentiable at a point when, close to that point, its change is well described by one linear function. The slope of that approximation is the derivative.
 
 ## Definition

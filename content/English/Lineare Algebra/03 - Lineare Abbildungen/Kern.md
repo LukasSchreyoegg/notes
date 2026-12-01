@@ -8,6 +8,9 @@ language: en
 ---
 # Kernel
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/linear-algebra-visualizations/linear-maps/)
+
 The kernel of a linear map contains every input that the map sends to zero. It measures exactly which directions are lost.
 
 ## Definition

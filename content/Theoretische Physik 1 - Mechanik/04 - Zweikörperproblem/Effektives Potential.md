@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik]
 ---
 # Effektives Potential (effective potential)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/orbits/kepler/)
+
 Bei einer Zentralkraft bleibt der Drehimpuls erhalten. Dadurch lässt sich die radiale Bewegung wie eine eindimensionale Bewegung auffassen, wenn man den Drehimpulsanteil als Teil eines effektiven Potentials behandelt.
 
 ## Radiale Energie

@@ -7,6 +7,9 @@ tags: [lineare-algebra]
 ---
 # Determinante (determinant)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/linear-algebra-visualizations/linear-maps/)
+
 Die Determinante sagt, um welchen Faktor eine Matrix Flächen bzw. Volumen streckt. Das Vorzeichen zeigt, ob dabei gespiegelt wird.
 
 ![[Determinante_Flaeche.svg]]

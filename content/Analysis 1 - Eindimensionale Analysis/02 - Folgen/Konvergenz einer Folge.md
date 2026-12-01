@@ -7,6 +7,9 @@ tags: [analysis]
 
 # Konvergenz einer Folge (convergence)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/limits/)
+
 Eine Folge konvergiert gegen $a$, wenn ihre Glieder $a$ beliebig nahe kommen und dann auch dort bleiben.
 
 ![[Konvergenz_Schlauch.svg]]

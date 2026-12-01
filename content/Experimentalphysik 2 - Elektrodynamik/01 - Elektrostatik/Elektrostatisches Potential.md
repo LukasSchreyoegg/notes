@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, elektrostatik]
 ---
 # Elektrostatisches Potential (electric potential)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/electrostatics/field-lines/)
+
 Das elektrische Potential ist potentielle Energie pro Ladung. Spannungen sind Potentialunterschiede und sagen, wie viel Energie pro Ladung übertragen wird.
 
 ## Definition

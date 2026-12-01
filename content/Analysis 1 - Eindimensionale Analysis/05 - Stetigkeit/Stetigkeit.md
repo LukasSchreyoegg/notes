@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Stetigkeit (continuity)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/continuity/)
+
 Eine Funktion ist stetig, wenn kleine Änderungen der Eingabe kleine Änderungen des Funktionswerts bewirken. Ihr Graph hat an der Stelle keinen Sprung oder Loch.
 
 ## Definition

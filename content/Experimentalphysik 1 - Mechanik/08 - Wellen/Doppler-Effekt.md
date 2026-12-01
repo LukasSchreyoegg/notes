@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, wellen]
 ---
 # Doppler-Effekt (Doppler effect)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/waves/doppler/)
+
 Bewegen sich Quelle und Beobachter relativ zum Medium, treffen die Wellenberge häufiger oder seltener ein. Die wahrgenommene Frequenz verschiebt sich.
 
 ## Schall im ruhenden Medium

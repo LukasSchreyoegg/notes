@@ -7,6 +7,9 @@ tags: [lineare-algebra, lineare-abbildung]
 ---
 # Lineare Abbildung (linear map)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/linear-algebra-visualizations/linear-maps/)
+
 Eine lineare Abbildung erhält die Rechenstruktur: Addieren vor oder nach der Abbildung führt zum gleichen Ergebnis.
 
 ## Definition

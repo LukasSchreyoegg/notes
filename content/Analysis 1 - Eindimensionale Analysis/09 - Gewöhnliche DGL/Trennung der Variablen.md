@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Trennung der Variablen (separation of variables)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/ode/)
+
 Bei einer separierbaren Differentialgleichung stehen alle $y$-Terme auf einer und alle $x$-Terme auf der anderen Seite. Dann wird die Gleichung durch Integrieren gelöst.
 
 ## Form und Rezept

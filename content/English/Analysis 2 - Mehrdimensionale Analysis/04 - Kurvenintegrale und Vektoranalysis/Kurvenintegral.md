@@ -7,6 +7,9 @@ tags: [analysis, english]
 language: en
 ---
 # Line integrals
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/curves/)
+
 Line integrals accumulate a quantity along a parametrized path. A scalar field $f$ is integrated with respect to arc length as
 $$\int_\gamma f\,ds=\int_a^b f(\gamma(t))\|\gamma'(t)\|\,dt.$$
 This can represent mass of a wire with density $f$.

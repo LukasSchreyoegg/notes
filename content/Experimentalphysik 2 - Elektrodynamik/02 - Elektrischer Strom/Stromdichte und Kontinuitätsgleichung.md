@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, strom]
 ---
 # Stromdichte und Kontinuitätsgleichung (current density)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/currents/drift/)
+
 Stromstärke zählt, wie viel Ladung pro Zeit durch eine Fläche fließt. Die Stromdichte zeigt zusätzlich, in welche Richtung und wie konzentriert der Strom fließt.
 
 ## Stromdichte

@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, elektrostatik]
 ---
 # Coulombsches Gesetz (Coulomb's law)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/electrostatics/field-lines/)
+
 Elektrische Ladungen üben Kräfte aufeinander aus. Gleichnamige Ladungen stoßen sich ab, ungleichnamige ziehen sich an; die Kraft nimmt mit dem Quadrat des Abstands ab.
 
 ## Gesetz

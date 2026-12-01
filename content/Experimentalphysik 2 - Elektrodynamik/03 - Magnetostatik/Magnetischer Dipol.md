@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, magnetostatik]
 ---
 # Magnetischer Dipol (magnetic dipole)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/magnetic-fields/dipole-in-field/)
+
 Eine kleine stromdurchflossene Schleife wirkt von weit weg wie ein magnetischer Dipol. Sein Moment beschreibt Stärke und Orientierung des magnetischen Feldmusters.
 
 ## Dipolmoment

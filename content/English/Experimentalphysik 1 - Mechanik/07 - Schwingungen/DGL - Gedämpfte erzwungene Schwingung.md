@@ -10,6 +10,9 @@ language: en
 ![[DGL_gedaempft_erzwungen.svg]]
 # Damped driven oscillation
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/oscillations/oscillator/)
+
 A damped, driven oscillator obeys $m\ddot x+b\dot x+kx=F_0\cos(\omega t)$. After the transient motion fades, it oscillates at the drive frequency with amplitude
 $$A(\omega)=\frac{F_0}{\sqrt{(k-m\omega^2)^2+(b\omega)^2}}.$$
 

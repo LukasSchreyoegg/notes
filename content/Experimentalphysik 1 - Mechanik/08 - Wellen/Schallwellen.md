@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, wellen]
 ---
 # Schallwellen (sound waves)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/waves/doppler/)
+
 Schall ist eine mechanische Druck- und Dichteschwankung, die sich durch ein Medium ausbreitet. In Luft ist er eine Longitudinalwelle: Luftteilchen schwingen parallel zur Ausbreitungsrichtung.
 
 ## Größen

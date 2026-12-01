@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Ableitungsregeln (differentiation rules)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/derivative/)
+
 Die Regeln zerlegen komplizierte Funktionen in bekannte Bausteine. Vor dem Ableiten lohnt sich, die äußerste Rechenoperation zu erkennen.
 
 ## Grundregeln

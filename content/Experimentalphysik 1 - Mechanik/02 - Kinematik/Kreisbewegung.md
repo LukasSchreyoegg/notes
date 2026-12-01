@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, kinematik]
 ---
 # Kreisbewegung (circular motion)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/rotating-frames/circular-motion/)
+
 Bei einer Kreisbewegung ändert sich die Richtung der Geschwindigkeit ständig. Auch bei konstantem Tempo gibt es daher eine Beschleunigung zum Kreismittelpunkt.
 
 ## Winkelgrößen

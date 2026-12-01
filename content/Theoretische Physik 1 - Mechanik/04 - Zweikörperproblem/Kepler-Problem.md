@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik, kepler]
 ---
 # Kepler-Problem (Kepler problem)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/orbits/kepler/)
+
 Das Kepler-Problem beschreibt zwei Körper, die sich mit einer anziehenden Kraft proportional zu $1/r^2$ wechselwirken. Nach der Zweikörperreduktion ist es eine Relativbewegung im Potential $U(r)=-\kappa/r$.
 
 ## Bahnform

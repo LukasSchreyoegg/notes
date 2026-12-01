@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Kurve und Bogenlänge (curve and arc length)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/curves/)
+
 Eine parametrisierte Kurve beschreibt, wie sich ein Punkt durch den Raum bewegt. Die Norm der Geschwindigkeit misst, wie schnell die Kurve ihre Spur durchläuft.
 
 ## Parametrisierte Kurve

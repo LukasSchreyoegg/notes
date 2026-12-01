@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, strom]
 ---
 # Kirchhoffsche Regeln (Kirchhoff's circuit laws)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/currents/circuits/)
+
 Kirchhoff-Regeln machen Ladungs- und Spannungsbilanzen für verzweigte Stromkreise nutzbar.
 
 ## Knotenregel

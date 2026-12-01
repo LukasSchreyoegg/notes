@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik, hamilton]
 ---
 # Satz von Liouville (Liouville's theorem)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/analytical-mechanics/phase-space/)
+
 Hamiltonsche Bewegung kann Phasenraumgebiete verformen, aber ihr Volumen nicht zusammendrücken oder aufblähen. Ein Ensemble von Anfangszuständen behält daher sein Phasenraumvolumen.
 
 ## Warum bleibt das Volumen erhalten?

@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik, hamilton]
 ---
 # Hamilton-Formalismus (Hamiltonian formalism)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/analytical-mechanics/phase-space/)
+
 Der Hamilton-Formalismus beschreibt die Bewegung mit Koordinaten und Impulsen. Statt einer Bewegungsgleichung zweiter Ordnung erhält man ein gekoppeltes System erster Ordnung im Phasenraum.
 
 ## Von Lagrange zu Hamilton

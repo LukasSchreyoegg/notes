@@ -8,6 +8,9 @@ language: en
 ---
 # Separation of variables
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/ode/)
+
 Separation of variables solves a first-order differential equation when the dependence on the unknown and the independent variable factors.
 
 ## Form and method

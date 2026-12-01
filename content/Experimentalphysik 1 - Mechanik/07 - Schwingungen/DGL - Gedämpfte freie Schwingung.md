@@ -6,6 +6,9 @@ tags: [experimentalphysik, schwingungen, dgl]
 ---
 # DGL: Gedämpfte freie Schwingung
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/oscillations/oscillator/)
+
 Reibung proportional zur Geschwindigkeit bremst die Feder, zum Beispiel eine Masse in Flüssigkeit. Je nach Stärke schwingt sie aus, kriecht zurück oder kehrt am schnellsten ohne Überschwingen in die Ruhelage zurück.
 
 ## Die DGL

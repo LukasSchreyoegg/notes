@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, schwingungen]
 ---
 # LRC-Schwingkreis (LRC circuit)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/ac-circuits/resonance/)
+
 Ein Kondensator und eine Spule tauschen elektrische und magnetische Energie aus. Der Widerstand dämpft die Schwingung; eine Spannungsquelle kann sie antreiben.
 
 ## Freie Schwingung

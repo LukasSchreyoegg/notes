@@ -6,6 +6,9 @@ tags: [experimentalphysik, mechanik, schwingungen]
 ---
 # Harmonischer Oszillator (harmonic oscillator)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/oscillations/oscillator/)
+
 Ein Körper, den eine Kraft proportional zur Auslenkung zurückzieht, schwingt sinusförmig. Fast jede kleine Schwingung in der Physik ist so ein Oszillator.
 
 ![[Harmonischer_Oszillator.svg]]

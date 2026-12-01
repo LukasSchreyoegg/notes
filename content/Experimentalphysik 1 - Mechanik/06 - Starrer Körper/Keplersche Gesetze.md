@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, gravitation]
 ---
 # Keplersche Gesetze (Kepler's laws)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/orbits/kepler/)
+
 Keplers Gesetze beschreiben die Bahnen von Planeten. Newtons Gravitation erklärt, warum diese Bahnen genau die beobachtete Form haben.
 
 ## Die drei Gesetze

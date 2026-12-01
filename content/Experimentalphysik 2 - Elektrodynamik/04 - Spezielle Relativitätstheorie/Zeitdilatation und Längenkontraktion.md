@@ -7,6 +7,9 @@ tags: [experimentalphysik, relativität]
 ---
 # Zeitdilatation und Längenkontraktion (time dilation and length contraction)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/relativity/time-dilation/)
+
 Beobachter, die sich relativ zueinander bewegen, messen unterschiedliche Zeitabstände und Längen. Entscheidend ist, welches System die Uhr oder den Körper in Ruhe sieht.
 
 ## Zeitdilatation

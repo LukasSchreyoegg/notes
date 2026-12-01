@@ -10,6 +10,9 @@ language: en
 ![[Riemann_Integral_Flaeche.svg]]
 # Riemann integral
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/integral/)
+
 The Riemann integral measures accumulated signed contribution over an interval. It is built by approximating the graph with rectangles and refining the partition.
 
 ## Definition idea

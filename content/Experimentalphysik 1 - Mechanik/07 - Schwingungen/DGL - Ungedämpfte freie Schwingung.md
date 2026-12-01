@@ -6,6 +6,9 @@ tags: [experimentalphysik, schwingungen, dgl]
 ---
 # DGL: Ungedämpfte freie Schwingung
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/oscillations/oscillator/)
+
 Keine Reibung, kein Antrieb, nur die Rückstellkraft. Die Masse schwingt für immer mit derselben Amplitude.
 
 ## Die DGL

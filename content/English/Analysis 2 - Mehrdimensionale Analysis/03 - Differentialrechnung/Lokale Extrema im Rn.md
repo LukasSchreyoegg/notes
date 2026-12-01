@@ -7,6 +7,9 @@ tags: [analysis, english]
 language: en
 ---
 # Local extrema in $\mathbb R^n$
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/critical-points/)
+
 A local extremum is a point whose function value is larger or smaller than the values at all sufficiently nearby points. Derivatives turn this geometric question into algebraic conditions.
 
 If $f$ is differentiable and has an interior local extremum at $a$, then $\nabla f(a)=0$. Such points are critical points, but they can be maxima, minima, or saddles. For a twice differentiable function, the Hessian helps classify them: positive definite indicates a strict local minimum; negative definite indicates a strict local maximum; an indefinite Hessian indicates a saddle. A semidefinite Hessian may not decide the result.

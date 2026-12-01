@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, felder]
 ---
 # Verschiebungsstrom (displacement current)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/em-waves/displacement-current/)
+
 Zwischen den Platten eines ladenden Kondensators fließen keine freien Ladungen durch das Dielektrikum. Trotzdem ändert sich dort das elektrische Feld; Maxwell behandelt diese Änderung in der Ampère-Gleichung wie einen Strombeitrag.
 
 ## Definition im Vakuum

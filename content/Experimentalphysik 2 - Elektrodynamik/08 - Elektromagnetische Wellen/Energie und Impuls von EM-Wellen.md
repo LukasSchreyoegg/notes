@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, wellen]
 ---
 # Energie und Impuls von EM-Wellen (energy and momentum of electromagnetic waves)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/em-waves/plane-wave/)
+
 Elektromagnetische Felder transportieren Energie und Impuls. Der Poynting-Vektor gibt Richtung und Stärke des Energieflusses an.
 
 ## Energiedichte und Energiefluss

@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, wellen]
 ---
 # Ebene elektromagnetische Welle (plane electromagnetic wave)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/em-waves/plane-wave/)
+
 Bei einer ebenen elektromagnetischen Welle sind $\vec E$ und $\vec B$ senkrecht zur Ausbreitungsrichtung und zueinander. Beide Felder schwingen gleichphasig.
 
 ![[EM_Welle_Felder.svg]]

@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, elektrostatik]
 ---
 # Elektrisches Feld (electric field)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/electrostatics/field-lines/)
+
 Das elektrische Feld beschreibt, welche Kraft eine kleine positive Probeladung an einem Ort erfahren würde. So wird die Wirkung vieler Ladungen als Feld statt als einzelne Kraftbilanz dargestellt.
 
 ## Definition

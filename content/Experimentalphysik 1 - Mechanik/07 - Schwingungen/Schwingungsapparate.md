@@ -6,6 +6,9 @@ tags: [experimentalphysik, schwingungen, apparate]
 ---
 # Schwingungsapparate
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/oscillations/pendulum/)
+
 Jede Schwingungsaufgabe läuft gleich: träge Größe aufschreiben, Rückstellkraft finden, kleine Winkel nähern, auf Standardform bringen und $\omega_0$ ablesen.
 
 ![[Schwingungsapparate.svg]]

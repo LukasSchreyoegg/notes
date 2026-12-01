@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, kinematik]
 ---
 # Wurf (projectile motion)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/motion/projectile/)
+
 Ohne Luftwiderstand sind Horizontal- und Vertikalbewegung unabhängig: horizontal bleibt die Geschwindigkeit konstant, vertikal beschleunigt die Schwerkraft nach unten.
 
 ## Modell

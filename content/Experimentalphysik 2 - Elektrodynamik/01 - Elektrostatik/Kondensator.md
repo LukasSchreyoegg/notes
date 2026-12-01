@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, elektrostatik]
 ---
 # Kondensator (capacitor)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/electrostatics/capacitor/)
+
 Ein Kondensator speichert getrennte Ladungen und damit elektrische Energie. Seine Kapazität sagt, wie viel Ladung pro Spannung gespeichert wird.
 
 ## Kapazität

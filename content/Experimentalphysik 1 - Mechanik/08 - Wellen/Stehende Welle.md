@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, wellen]
 ---
 # Stehende Welle (standing wave)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/waves/string/)
+
 Eine stehende Welle entsteht durch Überlagerung zweier gleichartiger Wellen, die in entgegengesetzte Richtungen laufen. Es gibt feste Orte ohne Bewegung (Knoten) und mit maximaler Bewegung (Bäuche).
 
 ## Entstehung

@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik]
 ---
 # Eindimensionale Bewegung im Potential (one-dimensional motion in a potential)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/energy-momentum/energy-landscape/)
+
 In einer Dimension lässt sich die Bewegung unter einer konservativen Kraft vollständig aus der Energie und der Kurve $U(x)$ verstehen. Es gilt $F(x)=-U'(x)$.
 
 ## Energie und erlaubte Bereiche

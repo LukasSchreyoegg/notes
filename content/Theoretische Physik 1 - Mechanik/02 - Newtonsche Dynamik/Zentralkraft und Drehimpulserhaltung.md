@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik]
 ---
 # Zentralkraft und Drehimpulserhaltung (central force and angular momentum conservation)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/orbits/kepler/)
+
 Eine Zentralkraft zeigt immer zum selben Zentrum und hängt nur vom Abstand ab: $\vec F=F(r)\vec e_r$. Weil ihr Hebelarm parallel zur Kraft ist, erzeugt sie kein Drehmoment um das Zentrum.
 
 ## Drehimpuls bleibt konstant

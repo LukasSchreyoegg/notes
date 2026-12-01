@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, wellen]
 ---
 # Hertzscher Dipol (Hertzian dipole)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/em-waves/hertz-dipole/)
+
 Ein Hertzscher Dipol ist ein kleiner, schwingender elektrischer Dipol. Seine beschleunigten Ladungen strahlen elektromagnetische Wellen ab; eine kurze Antenne ist das praktische Gegenstück.
 
 ## Fernfeld

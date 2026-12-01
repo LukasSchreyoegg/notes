@@ -8,6 +8,9 @@ language: en
 ---
 # Current density and continuity
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/currents/drift/)
+
 Current density $J$ is current per area with a direction set by positive-charge flow. Through a surface, $I=\int J\cdot dA$. Charge conservation gives the continuity equation
 $$\frac{\partial\rho}{\partial t}+\nabla\cdot J=0.$$
 

@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, magnetostatik]
 ---
 # Biot-Savart-Gesetz (Biot–Savart law)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/magnetic-field-simulator/)
+
 Das Biot-Savart-Gesetz berechnet das Magnetfeld eines stationären Stroms, indem man die Beiträge kleiner Leiterstücke addiert.
 
 ## Gesetz

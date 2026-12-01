@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Grenzwert einer Funktion (limit of a function)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/limits/)
+
 Der Grenzwert $L$ beschreibt, wohin $f(x)$ geht, wenn $x$ sich einer Stelle nähert. Der Funktionswert an der Stelle selbst spielt dabei keine Rolle.
 
 ## Definition

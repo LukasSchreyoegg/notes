@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, strömung]
 ---
 # Bernoulli-Gleichung (Bernoulli equation)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/fluids/bernoulli/)
+
 In einer idealen Strömung tauschen Druck, Bewegungsenergie und Lageenergie Anteile aus. Entlang einer Stromlinie bleibt ihre Summe konstant.
 
 ## Aussage

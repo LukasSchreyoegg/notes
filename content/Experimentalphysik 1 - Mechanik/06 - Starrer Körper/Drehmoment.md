@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, rotation]
 ---
 # Drehmoment (torque)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/rigid-body/gyroscope/)
+
 Das Drehmoment beschreibt, wie stark eine Kraft eine Drehbewegung um einen gewählten Punkt oder eine Achse verändert. Nicht nur die Kraftgröße, auch Hebelarm und Richtung zählen.
 
 ## Definition

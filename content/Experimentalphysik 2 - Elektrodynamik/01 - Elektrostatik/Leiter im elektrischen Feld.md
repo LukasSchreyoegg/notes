@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, elektrostatik]
 ---
 # Leiter im elektrischen Feld (conductor in electrostatic equilibrium)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/electrostatics/conductors/)
+
 In einem Leiter können sich freie Ladungen bewegen. Im elektrostatischen Gleichgewicht haben sie sich so verteilt, dass im Inneren kein elektrisches Feld mehr wirkt.
 
 ## Eigenschaften im Gleichgewicht

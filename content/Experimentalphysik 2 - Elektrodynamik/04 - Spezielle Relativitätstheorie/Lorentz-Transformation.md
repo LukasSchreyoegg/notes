@@ -7,6 +7,9 @@ tags: [experimentalphysik, relativität]
 ---
 # Lorentz-Transformation (Lorentz transformation)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/relativity/time-dilation/)
+
 Die Lorentz-Transformation verbindet Raum- und Zeitkoordinaten zweier Inertialsysteme, die sich relativ zueinander bewegen. Sie erhält die Lichtgeschwindigkeit und das Raumzeitintervall.
 
 ## Standardkonfiguration

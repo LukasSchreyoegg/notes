@@ -7,6 +7,9 @@ tags: [analysis, english]
 language: en
 ---
 # Divergence and curl
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/vector-calculus/divergence-curl/)
+
 Divergence and curl describe two local features of a vector field: source strength and rotation. For $F=(F_1,F_2,F_3)$,
 $$\nabla\cdot F=\partial_xF_1+\partial_yF_2+\partial_zF_3,
 \qquad\nabla\times F=\begin{pmatrix}\partial_yF_3-\partial_zF_2\\\partial_zF_1-\partial_xF_3\\\partial_xF_2-\partial_yF_1\end{pmatrix}.$$

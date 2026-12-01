@@ -10,6 +10,9 @@ tags:
 ---
 # Gleichmäßige Stetigkeit (uniform continuity)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/continuity/)
+
 Bei gleichmäßiger Stetigkeit funktioniert dieselbe Eingabe-Toleranz $\delta$ überall im Definitionsbereich. Bei gewöhnlicher Stetigkeit darf $\delta$ von der betrachteten Stelle abhängen.
 
 ## Definition

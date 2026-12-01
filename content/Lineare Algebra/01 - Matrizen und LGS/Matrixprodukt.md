@@ -7,6 +7,9 @@ tags: [lineare-algebra, matrizen]
 ---
 # Matrixprodukt (matrix product)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/linear-algebra-visualizations/linear-maps/)
+
 Das Matrixprodukt setzt zwei lineare Schritte zu einer Abbildung zusammen: $AB$ bedeutet zuerst $B$, dann $A$.
 
 ## Definition

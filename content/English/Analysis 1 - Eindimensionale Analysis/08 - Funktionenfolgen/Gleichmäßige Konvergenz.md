@@ -8,6 +8,9 @@ language: en
 ---
 # Uniform convergence
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/uniform-convergence/)
+
 A sequence of functions converges uniformly when one index cutoff controls the error everywhere on the domain. The speed of convergence cannot depend on the input point.
 
 ## Definition

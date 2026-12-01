@@ -8,6 +8,9 @@ language: en
 ---
 # Matrix representation of a linear map
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/linear-algebra-visualizations/linear-maps/)
+
 A matrix is a coordinate description of a linear map. To build it, record what the map does to each basis vector.
 
 ## Construction

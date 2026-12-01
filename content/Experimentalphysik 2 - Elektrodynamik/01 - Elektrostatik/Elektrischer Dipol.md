@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, elektrostatik]
 ---
 # Elektrischer Dipol (electric dipole)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/electrostatics/field-lines/)
+
 Ein elektrischer Dipol besteht aus zwei gleich großen, entgegengesetzten Ladungen mit Abstand. Nach außen bleibt bei großem Abstand vor allem die Orientierung des Ladungspaars sichtbar.
 
 ## Dipolmoment

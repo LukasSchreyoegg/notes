@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Taylorentwicklung (Taylor expansion)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/taylor/)
+
 Die Taylorentwicklung ersetzt eine glatte Funktion nahe $x_0$ durch ein Polynom, das dort Funktionswert und Ableitungen nachbildet.
 
 ## Taylorpolynom

@@ -6,6 +6,9 @@ tags: [experimentalphysik, schwingungen, dgl]
 ---
 # DGL: Gedämpfte erzwungene Schwingung
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/oscillations/oscillator/)
+
 Antrieb plus Reibung. Nach dem Einschwingen schwingt das System mit der Erregerfrequenz $\omega$. Amplitude und Phase hängen von $\omega$ ab: die Resonanzkurve.
 
 ## Die DGL

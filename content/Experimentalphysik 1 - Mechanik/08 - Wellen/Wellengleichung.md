@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, wellen]
 ---
 # Wellengleichung (wave equation)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/waves/string/)
+
 Die Wellengleichung beschreibt, wie eine Auslenkung durch Raum und Zeit läuft. Eine lokale Auslenkung beeinflusst ihre Nachbarschaft und breitet sich mit endlicher Geschwindigkeit aus.
 
 ## Eindimensionale Wellengleichung

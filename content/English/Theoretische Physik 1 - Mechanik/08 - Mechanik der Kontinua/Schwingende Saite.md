@@ -8,6 +8,9 @@ language: en
 ---
 # The vibrating string
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/waves/string/)
+
 For a stretched string with tension $T$ and linear mass density $\mu$, small transverse displacement $y(x,t)$ obeys
 $$\mu\,\partial_t^2y=T\,\partial_x^2y,$$
 so wave speed is $c=\sqrt{T/\mu}$.

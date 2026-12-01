@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, felder]
 ---
 # Selbstinduktion (self-induction)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/induction/self-induction/)
+
 Ändert sich der Strom in einer Spule, ändert sich ihr Magnetfeld und damit der magnetische Fluss durch die Spule selbst. Die induzierte Spannung wirkt dieser Stromänderung entgegen.
 
 ## Induktivität

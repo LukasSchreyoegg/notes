@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Extrema unter Nebenbedingungen (Lagrange multipliers)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/lagrange/)
+
 Bei einem Extremum auf einer zulässigen Fläche gibt es keine erlaubte Tangentenrichtung, in der die Zielfunktion weiter steigt. Daher zeigt ihr Gradient normal zur Fläche.
 
 ## Eine Nebenbedingung

@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, wellen]
 ---
 # Harmonische Welle (harmonic wave)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/waves/string/)
+
 Eine harmonische Welle ist eine sinusförmige Schwingung, die sich durch den Raum ausbreitet. Der Ort beeinflusst die Phase, die Zeit den momentanen Schwingungszustand.
 
 ## Formel

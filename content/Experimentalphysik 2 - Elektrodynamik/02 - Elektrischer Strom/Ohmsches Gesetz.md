@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, strom]
 ---
 # Ohmsches Gesetz (Ohm's law)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/currents/drift/)
+
 In einem ohmschen Leiter ist der Strom proportional zur angelegten Spannung. Die Proportionalität wird durch den Widerstand beschrieben.
 
 ## Bauteilgesetz

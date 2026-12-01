@@ -6,6 +6,9 @@ tags: [experimentalphysik, schwingungen, dgl]
 ---
 # DGL: Ungedämpfte erzwungene Schwingung
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/oscillations/oscillator/)
+
 Eine periodische Kraft treibt eine reibungsfreie Feder an. Neben der Resonanz entsteht eine Schwebung, in Resonanz wächst die Amplitude ohne Grenze.
 
 ## Die DGL

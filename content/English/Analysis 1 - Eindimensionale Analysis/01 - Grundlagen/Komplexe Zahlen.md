@@ -8,6 +8,9 @@ language: en
 ---
 # Complex numbers
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/complex-numbers/)
+
 Complex numbers extend the real line so that equations such as $x^2=-1$ have solutions. They are especially useful for oscillations and periodic functions.
 
 ## Algebra and geometry

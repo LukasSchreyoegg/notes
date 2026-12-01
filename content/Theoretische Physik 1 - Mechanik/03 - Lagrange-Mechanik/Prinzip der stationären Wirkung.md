@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik, lagrange]
 ---
 # Prinzip der stationären Wirkung (principle of stationary action)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/analytical-mechanics/least-action/)
+
 Von allen denkbaren Bahnen zwischen denselben Endpunkten erfüllt die wirkliche Bahn eine Variationsbedingung: Die Wirkung ist stationär gegenüber kleinen Bahnänderungen.
 
 ## Wirkung und Aussage

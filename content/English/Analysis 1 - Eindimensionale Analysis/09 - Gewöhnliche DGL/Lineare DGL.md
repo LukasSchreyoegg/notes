@@ -8,6 +8,9 @@ language: en
 ---
 # First-order linear differential equations
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/ode/)
+
 A first-order linear ODE combines the unknown function and its derivative linearly. An integrating factor turns the left side into one product derivative.
 
 ## Standard form

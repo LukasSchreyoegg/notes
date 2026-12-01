@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, dynamik]
 ---
 # Reibung (friction)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/motion/incline/)
+
 Reibung wirkt tangential zu Kontaktflächen und widersetzt sich der Relativbewegung oder ihrer drohenden Entstehung.
 
 ## Haft- und Gleitreibung

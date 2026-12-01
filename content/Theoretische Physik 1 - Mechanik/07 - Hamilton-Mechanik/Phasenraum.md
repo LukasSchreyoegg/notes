@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik, hamilton]
 ---
 # Phasenraum (phase space)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/analytical-mechanics/phase-space/)
+
 Der Phasenraum enthält nicht nur die Position, sondern auch den Impuls. Ein Punkt darin legt den momentanen Zustand eines mechanischen Systems vollständig fest.
 
 ## Koordinaten und Bewegung

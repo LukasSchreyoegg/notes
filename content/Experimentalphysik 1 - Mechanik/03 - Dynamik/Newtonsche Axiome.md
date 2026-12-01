@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, dynamik]
 ---
 # Newtonsche Axiome (Newton's laws)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/motion/incline/)
+
 Newtons Gesetze verbinden Bewegung mit ihren Ursachen: Ohne resultierende Kraft bleibt die Bewegung gleichförmig; eine Kraft ändert den Impuls.
 
 ## Die drei Gesetze

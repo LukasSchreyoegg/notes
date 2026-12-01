@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Fourierreihe (Fourier series)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/vector-calculus/fourier/)
+
 Eine Fourierreihe zerlegt eine periodische Funktion in Sinus- und Kosinusschwingungen. Komplizierte periodische Verläufe werden so aus einfachen Frequenzen zusammengesetzt.
 
 ## Entwicklung auf $[-\pi,\pi]$

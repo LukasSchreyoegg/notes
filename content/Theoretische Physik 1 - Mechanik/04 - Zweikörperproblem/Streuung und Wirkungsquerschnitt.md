@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik]
 ---
 # Streuung und Wirkungsquerschnitt (scattering and cross section)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/orbits/scattering/)
+
 Bei einer Streuung fliegt ein Teilchen an einem Streuzentrum vorbei und wird abgelenkt. Der Wirkungsquerschnitt übersetzt die Bahngeometrie in die messbare Häufigkeit gestreuter Teilchen.
 
 ## Stoßparameter und Ablenkwinkel

@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Kurvenintegral (line integral)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/curves/)
+
 Ein Kurvenintegral summiert eine Größe entlang eines Weges. Für ein Vektorfeld zählt, wie stark es in Tangentenrichtung zeigt; das ist die Arbeit entlang der Kurve.
 
 ## Vektorfeld entlang einer Kurve

@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, wechselstrom]
 ---
 # Komplexe Wechselstromrechnung (complex AC analysis)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/ac-circuits/ac-elements/)
+
 Komplexe Zeiger machen sinusförmige Wechselstromrechnung zu algebraischer Rechnung. Amplituden und Phasen werden gemeinsam als komplexe Zahlen behandelt.
 
 ## Zeiger

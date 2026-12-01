@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Gleichmäßige Konvergenz (uniform convergence)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/uniform-convergence/)
+
 Eine Funktionenfolge konvergiert gleichmäßig, wenn ein gemeinsamer Index $N$ die gewünschte Genauigkeit im ganzen Definitionsbereich garantiert.
 
 ## Definition

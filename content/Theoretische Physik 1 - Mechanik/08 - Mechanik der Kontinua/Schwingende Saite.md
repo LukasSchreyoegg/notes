@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik, wellen]
 ---
 # Schwingende Saite (vibrating string)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/waves/string/)
+
 Eine gespannte Saite kann quer zu ihrer Ruhelage schwingen. Für kleine Auslenkungen breiten sich Störungen als Wellen aus; feste Enden erlauben nur bestimmte Normalmoden.
 
 ## Wellengleichung

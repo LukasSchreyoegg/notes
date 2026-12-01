@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, dynamik]
 ---
 # Scheinkräfte (fictitious forces)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/rotating-frames/foucault/)
+
 In einem beschleunigten Bezugssystem scheint Newtons Bewegungsgesetz eine zusätzliche Kraft zu brauchen. Diese Scheinkraft entsteht durch die Wahl des Bezugssystems, nicht durch eine Wechselwirkung.
 
 ## Beschleunigtes Bezugssystem

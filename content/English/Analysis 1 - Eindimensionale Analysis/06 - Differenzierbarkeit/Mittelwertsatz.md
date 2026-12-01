@@ -10,6 +10,9 @@ language: en
 ![[Mittelwertsatz.svg]]
 # Mean value theorem
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/derivative/)
+
 The mean value theorem says that somewhere between two endpoints, a differentiable function has an instantaneous slope equal to its average slope across the interval.
 
 ## Statement

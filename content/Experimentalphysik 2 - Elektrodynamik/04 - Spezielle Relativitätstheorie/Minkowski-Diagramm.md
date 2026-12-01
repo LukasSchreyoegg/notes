@@ -7,6 +7,9 @@ tags: [experimentalphysik, relativität]
 ---
 # Minkowski-Diagramm (spacetime diagram)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/relativity/simultaneity/)
+
 Ein Minkowski-Diagramm zeichnet Ereignisse in Raum und Zeit. Lichtkegel markieren die Grenze, die Kausalität setzt; bewegte Beobachter haben gekippte Zeit- und Raumachsen.
 
 ![[Minkowski_Lichtkegel.svg]]

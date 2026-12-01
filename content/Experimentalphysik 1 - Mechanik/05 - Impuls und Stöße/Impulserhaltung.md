@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, impuls]
 ---
 # Impulserhaltung (conservation of momentum)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/energy-momentum/collisions/)
+
 Wenn auf ein System keine resultierende äußere Kraft wirkt, bleibt sein Gesamtimpuls konstant. Innere Kräfte können den Gesamtimpuls nur zwischen den Körpern umverteilen.
 
 ## Impuls

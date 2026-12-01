@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, magnetostatik]
 ---
 # Ampèresches Gesetz (Ampère's law)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/magnetic-fields/ampere-law/)
+
 Das Ampèresche Gesetz verknüpft den Umlauf des Magnetfelds mit dem Strom, der die geschlossene Kurve durchsetzt. Es ist besonders nützlich bei hoher Symmetrie.
 
 ## Magnetostatik

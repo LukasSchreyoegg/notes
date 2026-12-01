@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik]
 ---
 # Faradaysches Induktionsgesetz (Faraday's law)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/induction/faraday/)
+
 Ändert sich der magnetische Fluss durch eine Leiterschleife, entsteht in ihr eine Spannung. Egal, warum er sich ändert: Feld, Fläche oder Winkel.
 
 ![[Induktion_drei_Wege.svg]]

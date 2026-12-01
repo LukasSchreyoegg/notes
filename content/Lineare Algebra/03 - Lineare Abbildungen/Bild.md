@@ -7,6 +7,9 @@ tags: [lineare-algebra, bild]
 ---
 # Bild (image)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/linear-algebra-visualizations/linear-maps/)
+
 Das Bild einer linearen Abbildung enthält genau die Ausgaben, die tatsächlich erreichbar sind.
 
 ## Definition

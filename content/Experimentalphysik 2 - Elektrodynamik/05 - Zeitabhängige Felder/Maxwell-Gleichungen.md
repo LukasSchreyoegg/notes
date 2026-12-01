@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, felder]
 ---
 # Maxwell-Gleichungen (Maxwell's equations)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/em-waves/displacement-current/)
+
 Die Maxwell-Gleichungen fassen zusammen, wie elektrische und magnetische Felder entstehen und einander verändern. Sie verbinden Ladungen und Ströme mit elektromagnetischen Wellen.
 
 ## Im Vakuum in differentieller Form

@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik, lagrange]
 ---
 # Zwangsbedingungen und Lagrange-Multiplikatoren (constraints and Lagrange multipliers)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/analytical-mechanics/bead-on-hoop/)
+
 Eine Zwangsbedingung schränkt die möglichen Konfigurationen ein. Man kann sie entweder in die Koordinaten einbauen oder mit Multiplikatoren in die Bewegungsgleichungen aufnehmen.
 
 ## Holonome Zwangsbedingungen

@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, dynamik]
 ---
 # Gravitation (gravitation)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/orbits/kepler/)
+
 Jede Masse zieht jede andere Masse an. Die Kraft nimmt mit dem Quadrat des Abstands ab und wirkt entlang der Verbindungslinie.
 
 ## Newtons Gravitationsgesetz

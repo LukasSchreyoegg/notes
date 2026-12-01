@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, wechselstrom]
 ---
 # Generator und Transformator (generator and transformer)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/induction/generator/)
+
 Ein Generator wandelt mechanische Arbeit in elektrische Energie um, indem sich der magnetische Fluss durch eine Spule ändert. Ein Transformator überträgt Wechselspannung zwischen Spulen über ein veränderliches Magnetfeld.
 
 ## Generator

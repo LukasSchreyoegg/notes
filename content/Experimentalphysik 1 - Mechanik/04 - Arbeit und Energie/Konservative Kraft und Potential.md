@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, energie]
 ---
 # Konservative Kraft und Potential (conservative force and potential energy)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/energy-momentum/energy-landscape/)
+
 Bei einer konservativen Kraft hängt die Arbeit nur von Start- und Endpunkt ab. Man kann sie deshalb über eine potentielle Energie beschreiben.
 
 ## Definition

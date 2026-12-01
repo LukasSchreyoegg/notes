@@ -8,6 +8,9 @@ language: en
 ---
 # Bernoulli’s equation
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/fluids/bernoulli/)
+
 For steady, incompressible, non-viscous flow along a streamline, Bernoulli's equation is
 $$p+\tfrac12\rho v^2+\rho gh=\text{constant}.$$
 It balances pressure energy, kinetic energy, and gravitational potential energy per unit volume.

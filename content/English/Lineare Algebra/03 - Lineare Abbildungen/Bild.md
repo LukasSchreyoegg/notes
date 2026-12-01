@@ -8,6 +8,9 @@ language: en
 ---
 # Image
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/linear-algebra-visualizations/linear-maps/)
+
 The image is the set of outputs a map can actually produce. It tells how much of the target space is reached.
 
 ## Definition

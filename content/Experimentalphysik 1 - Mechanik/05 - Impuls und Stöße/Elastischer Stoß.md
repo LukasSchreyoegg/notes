@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, impuls]
 ---
 # Elastischer Stoß (elastic collision)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/energy-momentum/collisions/)
+
 Bei einem elastischen Stoß bleiben Gesamtimpuls und gesamte kinetische Energie erhalten. Die Körper verformen sich nicht dauerhaft und verlieren keine mechanische Energie an Wärme oder Schall.
 
 ## Gleichungen

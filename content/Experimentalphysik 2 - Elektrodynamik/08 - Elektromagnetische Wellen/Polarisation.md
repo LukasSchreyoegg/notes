@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, wellen]
 ---
 # Polarisation (polarization)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/em-waves/plane-wave/)
+
 Polarisation beschreibt, wie die elektrische Feldrichtung einer elektromagnetischen Welle schwingt. Sie ist eine Eigenschaft der transversalen Welle.
 
 ## Arten

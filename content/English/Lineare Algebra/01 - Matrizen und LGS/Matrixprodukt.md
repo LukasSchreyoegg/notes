@@ -8,6 +8,9 @@ language: en
 ---
 # Matrix multiplication
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/linear-algebra-visualizations/linear-maps/)
+
 Matrix multiplication is the algebra of composing linear maps. The order matters: doing one transformation and then another is usually different from reversing them.
 
 ## Definition

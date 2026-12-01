@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, energie]
 ---
 # Energieerhaltung (conservation of energy)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/energy-momentum/energy-landscape/)
+
 Energie verschwindet nicht: Sie wird übertragen oder in andere Energieformen umgewandelt. In einem abgeschlossenen System bleibt die Gesamtenergie konstant.
 
 ## Mechanische Energie

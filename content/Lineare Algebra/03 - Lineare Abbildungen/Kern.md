@@ -7,6 +7,9 @@ tags: [lineare-algebra, kern]
 ---
 # Kern (kernel)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/linear-algebra-visualizations/linear-maps/)
+
 Der Kern sammelt alle Vektoren, die eine lineare Abbildung auf null schickt. Er zeigt, welche Information bei der Abbildung verloren geht.
 
 ## Definition

@@ -8,6 +8,9 @@ language: en
 ---
 # The effective potential
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/orbits/kepler/)
+
 For central-force motion, angular momentum is conserved and the radial coordinate behaves like a one-dimensional particle in an effective potential:
 $$V_{\rm eff}(r)=V(r)+\frac{L^2}{2\mu r^2}.$$
 The second term is the centrifugal barrier associated with angular motion.

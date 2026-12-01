@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Divergenz und Rotation (divergence and curl)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/vector-calculus/divergence-curl/)
+
 Divergenz und Rotation beschreiben zwei lokale Eigenschaften eines Vektorfelds: Quellen oder Senken einerseits, Wirbel andererseits.
 
 ## Definition in $\mathbb R^3$

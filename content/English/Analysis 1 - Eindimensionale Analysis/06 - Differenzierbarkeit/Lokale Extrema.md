@@ -8,6 +8,9 @@ language: en
 ---
 # Local extrema
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/derivative/)
+
 A local maximum or minimum is a point where the function is at least as large or as small as nearby values. Derivatives help find and classify such points.
 
 ## Necessary condition

@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Differenzierbarkeit (differentiability)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/derivative/)
+
 Differenzierbarkeit heißt: In einer kleinen Umgebung sieht die Funktion aus wie eine Gerade. Die Ableitung ist deren Steigung.
 
 ## Definition

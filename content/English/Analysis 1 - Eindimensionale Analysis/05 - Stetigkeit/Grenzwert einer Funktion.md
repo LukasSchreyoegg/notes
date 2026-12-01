@@ -8,6 +8,9 @@ language: en
 ---
 # Function limits
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/limits/)
+
 A function has limit $L$ at $x_0$ when values near $x_0$ can be forced arbitrarily close to $L$. The value $f(x_0)$ itself does not determine the limit.
 
 ## Epsilon–delta definition

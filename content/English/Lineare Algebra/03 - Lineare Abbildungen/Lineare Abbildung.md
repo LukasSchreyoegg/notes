@@ -8,6 +8,9 @@ language: en
 ---
 # Linear map
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/linear-algebra-visualizations/linear-maps/)
+
 A linear map preserves the two operations that define a vector space: addition and scaling. It therefore carries linear combinations through unchanged.
 
 ## Definition

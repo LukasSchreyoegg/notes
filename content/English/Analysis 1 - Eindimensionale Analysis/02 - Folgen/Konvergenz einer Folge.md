@@ -10,6 +10,9 @@ language: en
 ![[Konvergenz_Schlauch.svg]]
 # Convergence of a sequence
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/limits/)
+
 A sequence converges when its terms eventually stay as close as we ask to one fixed number. “Eventually” may depend on the requested accuracy, but the limit does not depend on the index.
 
 ## Definition

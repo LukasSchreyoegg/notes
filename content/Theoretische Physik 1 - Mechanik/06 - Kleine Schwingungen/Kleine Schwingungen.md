@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik, schwingungen]
 ---
 # Kleine Schwingungen (small oscillations)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/oscillations/coupled-pendulums/)
+
 Viele Systeme sind nicht exakt harmonisch. Nahe einem stabilen Gleichgewicht lassen sie sich aber linearisieren und verhalten sich näherungsweise wie gekoppelte harmonische Oszillatoren.
 
 ## Näherung um das Gleichgewicht

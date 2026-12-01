@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Lokale Extrema im $\mathbb R^n$ (local extrema)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/several-variables/critical-points/)
+
 Bei einer inneren lokalen Extremstelle muss die Steigung in jeder Richtung verschwinden. Die Hesse-Matrix zeigt danach, ob der Punkt wie eine Schüssel, ein Hügel oder ein Sattel aussieht.
 
 ## Notwendige Bedingung

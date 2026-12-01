@@ -7,6 +7,9 @@ tags: [analysis]
 ---
 # Komplexe Zahlen (complex numbers)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/analysis-visualizations/one-variable/complex-numbers/)
+
 Komplexe Zahlen erweitern die reellen Zahlen um eine Richtung, in der eine Zahl mit Quadrat $-1$ existiert. Sie lassen sich als Punkte oder Pfeile in der Ebene auffassen.
 
 ## Definition

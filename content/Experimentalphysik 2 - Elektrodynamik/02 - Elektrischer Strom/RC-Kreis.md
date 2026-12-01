@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, strom]
 ---
 # RC-Kreis (RC circuit)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/currents/rc/)
+
 Ein Widerstand und ein Kondensator erzeugen eine exponentielle Lade- oder Entladekurve. Die Zeitkonstante $\tau=RC$ gibt an, wie schnell die Änderung abläuft.
 
 ## Laden an einer Gleichspannungsquelle

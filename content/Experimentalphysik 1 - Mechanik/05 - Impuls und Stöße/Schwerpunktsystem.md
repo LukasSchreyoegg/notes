@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, impuls]
 ---
 # Schwerpunktsystem (center-of-mass frame)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/energy-momentum/collisions/)
+
 Das Schwerpunktsystem bewegt sich mit der mittleren Bewegung des Systems. Dort ist der Gesamtimpuls null, wenn kein äußerer Impuls wirkt.
 
 ## Schwerpunkt und Geschwindigkeit

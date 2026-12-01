@@ -7,6 +7,9 @@ tags: [experimentalphysik, mechanik, schwingungen]
 ---
 # Resonanz (resonance)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/oscillations/oscillator/)
+
 Wird ein schwingungsfähiges System periodisch angeregt, wird die Antwort besonders groß, wenn Anregungs- und Eigenfrequenz nahe beieinanderliegen. Dämpfung begrenzt die Amplitude.
 
 ## Modell

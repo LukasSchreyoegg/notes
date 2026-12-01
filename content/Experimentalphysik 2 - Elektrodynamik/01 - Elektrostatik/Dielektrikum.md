@@ -7,6 +7,9 @@ tags: [experimentalphysik, elektrodynamik, elektrostatik]
 ---
 # Dielektrikum (dielectric material)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/electromagnetism-visualizations/electrostatics/capacitor/)
+
 Ein Dielektrikum ist ein isolierendes Material, dessen gebundene Ladungen sich im elektrischen Feld leicht verschieben. Diese Polarisation schwächt das Feld im Material und erhöht die Kapazität.
 
 ## Relative Permittivität

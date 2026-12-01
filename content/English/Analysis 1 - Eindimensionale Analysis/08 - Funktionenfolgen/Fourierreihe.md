@@ -8,6 +8,9 @@ language: en
 ---
 # Fourier series
 
+
+> **Matching interactive visualization:** [Open visualization ↗](https://lukasschreyoegg.github.io/analysis-visualizations/vector-calculus/fourier/)
+
 A Fourier series represents a periodic function as a sum of sine and cosine waves. It separates a complicated periodic signal into simple frequencies.
 
 ## Form for period $2\pi$

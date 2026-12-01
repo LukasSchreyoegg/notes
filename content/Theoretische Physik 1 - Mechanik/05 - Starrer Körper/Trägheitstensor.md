@@ -7,6 +7,9 @@ tags: [theoretische-physik, mechanik, starrer-koerper]
 ---
 # Trägheitstensor (inertia tensor)
 
+
+> **Passende interaktive Visualisierung:** [Visualisierung öffnen ↗](https://lukasschreyoegg.github.io/mechanics-visualizations/rigid-body/free-rotation/)
+
 Bei einem starren Körper hängt der Drehimpuls im Allgemeinen nicht parallel zur Winkelgeschwindigkeit. Der Trägheitstensor beschreibt diese Richtungs- und Massenverteilung.
 
 ## Definition
