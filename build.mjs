@@ -15,7 +15,7 @@ const IMG_DIR = '_bilder';
 const SUBJECTS = {
   la: { de: 'Lineare Algebra', en: 'Linear algebra', color: '#86B892', tint: '#E3F0E5', sem: '1', href: `${BASE}/lineare-algebra/` },
   ana: { de: 'Analysis', en: 'Analysis', color: '#2F6B3E', tint: '#D8E8DB', sem: '1–2', href: `${BASE}/analysis/` },
-  ex: { de: 'Experimentalphysik', en: 'Experimental physics', color: '#C27A3A', tint: '#F6E3D0', sem: '1–2', href: `${BASE}/experimentalphysik/` },
+  ex: { de: 'Experimental\u00ADphysik', en: 'Experimental physics', color: '#C27A3A', tint: '#F6E3D0', sem: '1–2', href: `${BASE}/experimentalphysik/` },
   th: { de: 'Theoretische Physik', en: 'Theoretical physics', color: '#4A6FA5', tint: '#DFE7F3', sem: '2–3', href: `${BASE}/theoretische-physik/` }
 };
 
