@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 290" width="940" height="290" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/>
+    </marker>
+    <marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9a9a9a"/>
+    </marker>
+  </defs>
+  <style>
+    .bg{fill:#0b0b0c}
+    .ax{stroke:#3a3a3e;stroke-width:1}
+    .sq{fill:none;stroke:#9a9a9a;stroke-width:1.2;stroke-dasharray:4 4}
+    .pg{fill:#ffffff;fill-opacity:.14;stroke:#ffffff;stroke-opacity:.5;stroke-width:1}
+    .vec{stroke:#ffffff;stroke-width:2;fill:none}
+    .arc{stroke:#9a9a9a;stroke-width:1.5;fill:none}
+    .var{font-family:"Times New Roman",Times,serif;font-style:italic;font-size:17px;fill:#ffffff}
+    .lab{font-size:12.5px;fill:#9a9a9a}
+    .area{font-size:13px;fill:#d6d6d6;text-anchor:middle}
+    .t1{font-family:"Times New Roman",Times,serif;font-size:17px;fill:#d6d6d6;text-anchor:middle}
+    .t2{font-size:12.5px;fill:#9a9a9a;text-anchor:middle}
+  </style>
+
+  <!-- Panel 1: det = 3 -->
+  <g transform="translate(10,10)">
+    <rect class="bg" width="300" height="270" rx="14"/>
+    <text class="lab" x="18" y="30">gestrichelt: Fläche 1</text>
+    <line class="ax" x1="40" y1="180" x2="280" y2="180"/>
+    <line class="ax" x1="90" y1="40" x2="90" y2="205"/>
+    <rect class="sq" x="90" y="135" width="45" height="45"/>
+    <polygon class="pg" points="90,180 180,135 225,45 135,90"/>
+    <text class="area" x="160" y="118">Fläche 3</text>
+    <line class="vec" x1="90" y1="180" x2="178" y2="136" marker-end="url(#a)"/>
+    <line class="vec" x1="90" y1="180" x2="134" y2="92" marker-end="url(#a)"/>
+    <text class="var" x="186" y="150">a₁</text>
+    <text class="var" x="110" y="84">a₂</text>
+    <path class="arc" d="M116.8,166.6 A30,30 0 0 0 103.4,153.2" marker-end="url(#s)"/>
+    <text class="t1" x="150" y="236">det A = 3</text>
+    <text class="t2" x="150" y="256">Fläche × 3 · Drehsinn bleibt</text>
+  </g>
+
+  <!-- Panel 2: det = 0 -->
+  <g transform="translate(320,10)">
+    <rect class="bg" width="300" height="270" rx="14"/>
+    <text class="lab" x="18" y="30">gestrichelt: Fläche 1</text>
+    <line class="ax" x1="40" y1="180" x2="280" y2="180"/>
+    <line class="ax" x1="90" y1="40" x2="90" y2="205"/>
+    <rect class="sq" x="90" y="135" width="45" height="45"/>
+    <line x1="90" y1="180" x2="225" y2="112.5" stroke="#ffffff" stroke-opacity=".25" stroke-width="7" stroke-linecap="round"/>
+    <line class="vec" x1="90" y1="180" x2="178" y2="136" marker-end="url(#a)"/>
+    <line class="vec" x1="90" y1="180" x2="133" y2="158.5" marker-end="url(#a)"/>
+    <text class="var" x="166" y="122">a₁</text>
+    <text class="var" x="118" y="200">a₂</text>
+    <text class="area" x="200" y="90">platt: Fläche 0</text>
+    <text class="t1" x="150" y="236">det A = 0</text>
+    <text class="t2" x="150" y="256">Fläche → 0 · nicht invertierbar</text>
+  </g>
+
+  <!-- Panel 3: det = -3 -->
+  <g transform="translate(630,10)">
+    <rect class="bg" width="300" height="270" rx="14"/>
+    <text class="lab" x="18" y="30">gestrichelt: Fläche 1</text>
+    <line class="ax" x1="40" y1="180" x2="280" y2="180"/>
+    <line class="ax" x1="90" y1="40" x2="90" y2="205"/>
+    <rect class="sq" x="90" y="135" width="45" height="45"/>
+    <polygon class="pg" points="90,180 180,135 225,45 135,90"/>
+    <text class="area" x="160" y="118">Fläche 3</text>
+    <line class="vec" x1="90" y1="180" x2="134" y2="92" marker-end="url(#a)"/>
+    <line class="vec" x1="90" y1="180" x2="178" y2="136" marker-end="url(#a)"/>
+    <text class="var" x="110" y="84">a₁</text>
+    <text class="var" x="186" y="150">a₂</text>
+    <path class="arc" d="M103.4,153.2 A30,30 0 0 1 116.8,166.6" marker-end="url(#s)"/>
+    <text class="t1" x="150" y="236">det A = −3</text>
+    <text class="t2" x="150" y="256">Fläche × 3 · Drehsinn kippt (gespiegelt)</text>
+  </g>
+</svg>

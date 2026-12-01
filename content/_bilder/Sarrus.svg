@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" width="540" height="250" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
+  <style>
+    .bg{fill:#0b0b0c}
+    .p{stroke:#ffffff;stroke-opacity:.55;stroke-width:1.6}
+    .m{stroke:#9a9a9a;stroke-width:1.6;stroke-dasharray:5 5}
+    .box{fill:#0b0b0c}
+    .e{font-family:"Times New Roman",Times,serif;font-style:italic;font-size:19px;fill:#ffffff;text-anchor:middle;dominant-baseline:middle}
+    .r{font-family:"Times New Roman",Times,serif;font-style:italic;font-size:19px;fill:#9a9a9a;text-anchor:middle;dominant-baseline:middle}
+    .sg{font-size:20px;text-anchor:middle}
+    .lab{font-size:12.5px;fill:#9a9a9a;text-anchor:middle}
+  </style>
+  <rect class="bg" width="540" height="250" rx="14"/>
+  <text class="lab" x="420" y="28">erste zwei Spalten wiederholt</text>
+  <line x1="320" y1="45" x2="320" y2="195" stroke="#3a3a3e" stroke-width="1"/>
+  <!-- + Diagonalen -->
+  <line class="p" x1="70" y1="60" x2="270" y2="180"/>
+  <line class="p" x1="170" y1="60" x2="370" y2="180"/>
+  <line class="p" x1="270" y1="60" x2="470" y2="180"/>
+  <!-- − Diagonalen -->
+  <line class="m" x1="270" y1="60" x2="70" y2="180"/>
+  <line class="m" x1="370" y1="60" x2="170" y2="180"/>
+  <line class="m" x1="470" y1="60" x2="270" y2="180"/>
+  <!-- Einträge -->
+  <g>
+    <rect class="box" x="48" y="46" width="44" height="28"/><text class="e" x="70" y="60">a₁₁</text>
+    <rect class="box" x="148" y="46" width="44" height="28"/><text class="e" x="170" y="60">a₁₂</text>
+    <rect class="box" x="248" y="46" width="44" height="28"/><text class="e" x="270" y="60">a₁₃</text>
+    <rect class="box" x="348" y="46" width="44" height="28"/><text class="r" x="370" y="60">a₁₁</text>
+    <rect class="box" x="448" y="46" width="44" height="28"/><text class="r" x="470" y="60">a₁₂</text>
+    <rect class="box" x="48" y="106" width="44" height="28"/><text class="e" x="70" y="120">a₂₁</text>
+    <rect class="box" x="148" y="106" width="44" height="28"/><text class="e" x="170" y="120">a₂₂</text>
+    <rect class="box" x="248" y="106" width="44" height="28"/><text class="e" x="270" y="120">a₂₃</text>
+    <rect class="box" x="348" y="106" width="44" height="28"/><text class="r" x="370" y="120">a₂₁</text>
+    <rect class="box" x="448" y="106" width="44" height="28"/><text class="r" x="470" y="120">a₂₂</text>
+    <rect class="box" x="48" y="166" width="44" height="28"/><text class="e" x="70" y="180">a₃₁</text>
+    <rect class="box" x="148" y="166" width="44" height="28"/><text class="e" x="170" y="180">a₃₂</text>
+    <rect class="box" x="248" y="166" width="44" height="28"/><text class="e" x="270" y="180">a₃₃</text>
+    <rect class="box" x="348" y="166" width="44" height="28"/><text class="r" x="370" y="180">a₃₁</text>
+    <rect class="box" x="448" y="166" width="44" height="28"/><text class="r" x="470" y="180">a₃₂</text>
+  </g>
+  <!-- Vorzeichen -->
+  <text class="sg" x="286" y="216" fill="#ffffff">+</text>
+  <text class="sg" x="386" y="216" fill="#ffffff">+</text>
+  <text class="sg" x="486" y="216" fill="#ffffff">+</text>
+  <text class="sg" x="54" y="216" fill="#9a9a9a">−</text>
+  <text class="sg" x="154" y="216" fill="#9a9a9a">−</text>
+  <text class="sg" x="254" y="216" fill="#9a9a9a">−</text>
+  <text class="lab" x="270" y="240">durchgezogen: + · gestrichelt: −</text>
+</svg>

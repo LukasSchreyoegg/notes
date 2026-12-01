@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 300" width="940" height="300" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
+<style>.bg{fill:#0b0b0c}.ax{stroke:#3a3a3e;stroke-width:1}.band{fill:#ffffff;fill-opacity:.12}.edge{stroke:#ffffff;stroke-opacity:.35;stroke-width:1}.mid{stroke:#9a9a9a;stroke-width:1;stroke-dasharray:4 4}.Nl{stroke:#9a9a9a;stroke-width:1.2;stroke-dasharray:3 4}.in{fill:#ffffff}.out{fill:#5a5a5e}.var{font-family:"Times New Roman",Times,serif;font-style:italic;font-size:16px;fill:#ffffff}.lab{font-size:12.5px;fill:#9a9a9a}.t1{font-family:"Times New Roman",Times,serif;font-size:17px;fill:#d6d6d6;text-anchor:middle}.t2{font-size:12.5px;fill:#9a9a9a;text-anchor:middle}</style>
+<g transform="translate(10,10)"><rect class="bg" width="450" height="280" rx="14"/>
+<line class="ax" x1="40" y1="215" x2="430" y2="215"/><line class="ax" x1="40" y1="20" x2="40" y2="215"/>
+<text class="var" x="420" y="234">n</text>
+<rect class="band" x="40" y="90.5" width="390" height="55.0"/>
+<line class="edge" x1="40" y1="90.5" x2="430" y2="90.5"/><line class="edge" x1="40" y1="145.5" x2="430" y2="145.5"/>
+<line class="mid" x1="40" y1="118" x2="430" y2="118"/>
+<text class="var" x="20" y="123">a</text>
+<text class="lab" x="364" y="84.5">a + ε</text><text class="lab" x="364" y="161.5">a − ε</text>
+<line class="Nl" x1="95.75" y1="20" x2="95.75" y2="215"/><text class="var" x="90.75" y="234">N</text>
+<circle class="out" cx="64.5" cy="200.5" r="3.6"/>
+<circle class="out" cx="77.0" cy="76.8" r="3.6"/>
+<circle class="out" cx="89.5" cy="145.5" r="3.6"/>
+<circle class="in" cx="102.0" cy="97.4" r="3.6"/>
+<circle class="in" cx="114.5" cy="134.5" r="3.6"/>
+<circle class="in" cx="127.0" cy="104.2" r="3.6"/>
+<circle class="in" cx="139.5" cy="129.8" r="3.6"/>
+<circle class="in" cx="152.0" cy="107.7" r="3.6"/>
+<circle class="in" cx="164.5" cy="127.2" r="3.6"/>
+<circle class="in" cx="177.0" cy="109.8" r="3.6"/>
+<circle class="in" cx="189.5" cy="125.5" r="3.6"/>
+<circle class="in" cx="202.0" cy="111.1" r="3.6"/>
+<circle class="in" cx="214.5" cy="124.3" r="3.6"/>
+<circle class="in" cx="227.0" cy="112.1" r="3.6"/>
+<circle class="in" cx="239.5" cy="123.5" r="3.6"/>
+<circle class="in" cx="252.0" cy="112.8" r="3.6"/>
+<circle class="in" cx="264.5" cy="122.9" r="3.6"/>
+<circle class="in" cx="277.0" cy="113.4" r="3.6"/>
+<circle class="in" cx="289.5" cy="122.3" r="3.6"/>
+<circle class="in" cx="302.0" cy="113.9" r="3.6"/>
+<circle class="in" cx="314.5" cy="121.9" r="3.6"/>
+<circle class="in" cx="327.0" cy="114.2" r="3.6"/>
+<circle class="in" cx="339.5" cy="121.6" r="3.6"/>
+<circle class="in" cx="352.0" cy="114.6" r="3.6"/>
+<circle class="in" cx="364.5" cy="121.3" r="3.6"/>
+<circle class="in" cx="377.0" cy="114.8" r="3.6"/>
+<circle class="in" cx="389.5" cy="121.1" r="3.6"/>
+<circle class="in" cx="402.0" cy="115.1" r="3.6"/>
+<circle class="in" cx="414.5" cy="120.8" r="3.6"/>
+<text class="t1" x="225" y="256">ε = 0,5  →  N = 3</text>
+<text class="t2" x="225" y="274">ab N liegen alle Glieder im Schlauch</text></g>
+<g transform="translate(480,10)"><rect class="bg" width="450" height="280" rx="14"/>
+<line class="ax" x1="40" y1="215" x2="430" y2="215"/><line class="ax" x1="40" y1="20" x2="40" y2="215"/>
+<text class="var" x="420" y="234">n</text>
+<rect class="band" x="40" y="109.8" width="390" height="16.5"/>
+<line class="edge" x1="40" y1="109.8" x2="430" y2="109.8"/><line class="edge" x1="40" y1="126.2" x2="430" y2="126.2"/>
+<line class="mid" x1="40" y1="118" x2="430" y2="118"/>
+<text class="var" x="20" y="123">a</text>
+<text class="lab" x="364" y="103.8">a + ε</text><text class="lab" x="364" y="142.2">a − ε</text>
+<line class="Nl" x1="183.25" y1="20" x2="183.25" y2="215"/><text class="var" x="178.25" y="234">N</text>
+<circle class="out" cx="64.5" cy="200.5" r="3.6"/>
+<circle class="out" cx="77.0" cy="76.8" r="3.6"/>
+<circle class="out" cx="89.5" cy="145.5" r="3.6"/>
+<circle class="out" cx="102.0" cy="97.4" r="3.6"/>
+<circle class="out" cx="114.5" cy="134.5" r="3.6"/>
+<circle class="out" cx="127.0" cy="104.2" r="3.6"/>
+<circle class="out" cx="139.5" cy="129.8" r="3.6"/>
+<circle class="out" cx="152.0" cy="107.7" r="3.6"/>
+<circle class="out" cx="164.5" cy="127.2" r="3.6"/>
+<circle class="out" cx="177.0" cy="109.8" r="3.6"/>
+<circle class="in" cx="189.5" cy="125.5" r="3.6"/>
+<circle class="in" cx="202.0" cy="111.1" r="3.6"/>
+<circle class="in" cx="214.5" cy="124.3" r="3.6"/>
+<circle class="in" cx="227.0" cy="112.1" r="3.6"/>
+<circle class="in" cx="239.5" cy="123.5" r="3.6"/>
+<circle class="in" cx="252.0" cy="112.8" r="3.6"/>
+<circle class="in" cx="264.5" cy="122.9" r="3.6"/>
+<circle class="in" cx="277.0" cy="113.4" r="3.6"/>
+<circle class="in" cx="289.5" cy="122.3" r="3.6"/>
+<circle class="in" cx="302.0" cy="113.9" r="3.6"/>
+<circle class="in" cx="314.5" cy="121.9" r="3.6"/>
+<circle class="in" cx="327.0" cy="114.2" r="3.6"/>
+<circle class="in" cx="339.5" cy="121.6" r="3.6"/>
+<circle class="in" cx="352.0" cy="114.6" r="3.6"/>
+<circle class="in" cx="364.5" cy="121.3" r="3.6"/>
+<circle class="in" cx="377.0" cy="114.8" r="3.6"/>
+<circle class="in" cx="389.5" cy="121.1" r="3.6"/>
+<circle class="in" cx="402.0" cy="115.1" r="3.6"/>
+<circle class="in" cx="414.5" cy="120.8" r="3.6"/>
+<text class="t1" x="225" y="256">ε = 0,15  →  N = 10</text>
+<text class="t2" x="225" y="274">schmalerer Schlauch → späteres N, aber es gibt eins</text></g>
+</svg>
