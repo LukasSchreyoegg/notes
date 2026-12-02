@@ -9,10 +9,3 @@ Die Notizen entstehen in Obsidian (`content/`). `build.mjs` erzeugt daraus die S
 Die Notizen wurden mit KI-Unterstützung (Claude, ChatGPT) überarbeitet; Inhalt, Auswahl und Prüfung liegen bei mir.
 
 Keine Garantie für Richtigkeit. Fehler oder Verbesserungsvorschläge gern an lukas.schreyoegg@tum.de.
-
-## Aktualisieren
-1. `aktualisieren.command` doppelklicken (kopiert den Ordner „Physik Notes Student“ nach `content/`).
-2. In GitHub Desktop committen und pushen.
-3. Die GitHub Action baut und veröffentlicht die Seite nach etwa einer Minute.
-
-Lokal bauen: `npm install`, dann `node build.mjs` → Ergebnis in `public/`.
