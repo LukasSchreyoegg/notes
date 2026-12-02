@@ -6,7 +6,7 @@ Notizen zu den ersten beiden Semestern Physik an der TUM (Analysis 1 und 2, Line
 
 Die Notizen entstehen in Obsidian (`content/`). `build.mjs` erzeugt daraus die Seiten im Design meiner Website: Übersicht mit Graph aller Notizen, Fach- und Vorlesungsseiten mit Suche und eine Seite pro Notiz. Formeln werden beim Bauen mit KaTeX gerendert, Obsidian-Links (`[[…]]`) werden zu normalen Links, Rückverweise werden automatisch gesammelt.
 
-Die Notizen wurden mit KI-Unterstützung (Claude, ChatGPT) überarbeitet; Inhalt, Auswahl und Prüfung liegen bei mir. Auch der Generator ist mit Claude entstanden.
+Die Notizen wurden mit KI-Unterstützung (Claude, ChatGPT) überarbeitet; Inhalt, Auswahl und Prüfung liegen bei mir.
 
 Keine Garantie für Richtigkeit. Fehler oder Verbesserungsvorschläge gern an lukas.schreyoegg@tum.de.
 
