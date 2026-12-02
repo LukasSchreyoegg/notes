@@ -8,6 +8,8 @@ language: en
 # Analysis 2 — overview
 Analysis 2 extends limits and continuity beyond the real line. It studies differentiable maps between spaces, uses derivatives to describe geometry, and applies integration and optimization to curves and functions.
 
+**All theorems and criteria:** [[English/Analysis 2 - Mehrdimensionale Analysis/Theorem collection - Analysis 2|Analysis 2 theorem collection]]
+
 ## 1 · Metric and normed spaces
 [[English/Analysis 2 - Mehrdimensionale Analysis/01 - Metrische Räume/Metrischer Raum|Metric spaces]] define distance abstractly. Open and closed sets, compactness, connectedness, and continuity then describe the structure preserved by limits. Norms add a way to measure vector size and the size of linear maps.
 

@@ -10,6 +10,8 @@ language: en
 
 Analysis 1 makes precise what it means for numbers and functions to approach values. That foundation leads to continuity, derivatives, integrals, infinite series, and differential equations.
 
+**All theorems and criteria:** [[English/Analysis 1 - Eindimensionale Analysis/Theorem collection - Analysis 1|Analysis 1 theorem collection]]
+
 ## Chapters and guiding questions
 
 ### 01 · Foundations — how do we state and prove claims?

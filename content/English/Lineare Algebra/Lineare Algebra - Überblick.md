@@ -12,6 +12,8 @@ language: en
 
 Linear algebra moves from vector spaces to maps between them, then uses rank, determinants, and eigenvalues to reveal how those maps behave. Inner products add geometry and make important transformations easier to understand.
 
+**All theorems and equivalences:** [[English/Lineare Algebra/Theorem collection - Linear Algebra|Linear algebra theorem collection]]
+
 ## Chapters and guiding questions
 
 ### 01 · Matrices and linear systems — how do we solve $Ax=b$?

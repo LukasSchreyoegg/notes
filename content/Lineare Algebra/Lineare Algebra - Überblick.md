@@ -9,6 +9,8 @@ tags: [lineare-algebra, überblick]
 
 Der rote Faden: Vektoren beschreiben Zustände, Matrizen beschreiben lineare Veränderungen, und eine passende Basis macht diese Veränderungen einfach.
 
+**Alle Sätze und Äquivalenzen:** [[Lineare Algebra/Satzsammlung Lineare Algebra|Satzsammlung Lineare Algebra]]
+
 ![[LinAlg_Karte.svg]]
 
 ## Kapitel und Leitfragen

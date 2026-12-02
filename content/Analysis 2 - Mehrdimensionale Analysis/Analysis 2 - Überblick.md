@@ -8,6 +8,8 @@ tags: [analysis, überblick]
 
 Analysis 2 verallgemeinert Grenzwerte und Stetigkeit auf metrische Räume, baut die Ableitung als lineare Abbildung auf und nutzt sie für Geometrie, Kurvenintegrale und Variationsprobleme.
 
+**Alle Sätze und Kriterien:** [[Analysis 2 - Mehrdimensionale Analysis/Satzsammlung Analysis 2|Satzsammlung Analysis 2]]
+
 ## 01 · Metrische Räume — Wie lässt sich Nähe ohne Koordinaten beschreiben?
 [[Metrischer Raum]] · [[Offene und abgeschlossene Mengen]] · [[Rand, Inneres und Abschluss]] · [[Kompaktheit]] · [[Zusammenhängende Menge]] · [[Stetigkeit in metrischen Räumen]]
 
